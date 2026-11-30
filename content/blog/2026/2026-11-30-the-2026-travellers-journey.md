@@ -1,5 +1,5 @@
 ---
-title: The 2026 Traveler's Journey
+title: The 2026 Traveller's Journey
 hero: ./golden-temple.jpg
 ---
 
