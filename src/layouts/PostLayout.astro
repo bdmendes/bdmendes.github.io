@@ -105,12 +105,49 @@ const displayDate = dayjs(date).format("ll");
         }
       </div>
     </div>
-    <article><slot /></article>
+    <article data-post-content><slot /></article>
     <PrevNext {prev} {next} label="Previous and next" class="not-prose max-w-min min-w-full" />
   </div>
+  <dialog id="article-image-viewer" class="modal pagefind-exclude no-print" aria-label="Enlarged image">
+    <div class="modal-box w-fit max-w-[min(64rem,calc(100%-2rem),calc(var(--image-width,100%)+1rem))] p-2">
+      <img alt="" class="mx-auto max-h-[75dvh] rounded-field object-contain" />
+    </div>
+    <form method="dialog" class="modal-backdrop">
+      <button tabindex="-1" aria-label="Close image viewer"></button>
+    </form>
+  </dialog>
 </BaseLayout>
 
 <script>
   // Touch scrollbars flash on load; show a code block's only once it is scrolled.
   document.querySelectorAll("pre").forEach((pre) => pre.addEventListener("scroll", () => pre.classList.add("scrolled"), { once: true }));
+
+  // Initialize a global image viewer for a post's images.
+  // For each element, wrap it in a button and hook the click to a source setter.
+  const viewer = document.querySelector<HTMLDialogElement>("#article-image-viewer")!;
+  const enlargedImage = viewer.querySelector("img")!;
+  enlargedImage.addEventListener("load", () => {
+    viewer.style.setProperty("--image-width", `${enlargedImage.naturalWidth}px`);
+  });
+  document.querySelectorAll<HTMLImageElement>("[data-post-content] p > img").forEach((image) => {
+    if (image.closest("a, button")) return;
+    const caption = image.nextElementSibling;
+    const description = image.alt || (caption?.matches("em") ? caption.textContent?.trim() : "");
+    const trigger = document.createElement("button");
+    trigger.type = "button";
+    trigger.className = "article-image-trigger";
+    trigger.setAttribute("aria-haspopup", "dialog");
+    trigger.setAttribute("aria-label", description ? `Enlarge image: ${description}` : "Enlarge image");
+    image.before(trigger);
+    trigger.append(image);
+    trigger.addEventListener("click", () => {
+      if (enlargedImage.src !== image.src) {
+        viewer.style.removeProperty("--image-width");
+        enlargedImage.src = image.src;
+      }
+      enlargedImage.alt = description || "";
+      trigger.focus({ preventScroll: true });
+      viewer.showModal();
+    });
+  });
 </script>

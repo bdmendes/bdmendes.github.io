@@ -251,10 +251,21 @@ body {
     quotes: none !important;
   }
 
-  p > img {
+  p > img,
+  .article-image-trigger > img {
     @apply rounded-field mb-1 w-auto object-contain;
     max-width: min(100%, 32rem);
     max-height: min(70svh, 24rem);
+  }
+
+  .article-image-trigger {
+    @apply block w-fit mx-auto mb-1 cursor-zoom-in rounded-field;
+    max-width: min(100%, 32rem);
+    margin-top: 2em;
+
+    > img {
+      @apply my-0;
+    }
   }
 
   iframe {
@@ -271,12 +282,12 @@ body {
     }
   }
 
-  p img + em,
+  p :is(img, .article-image-trigger) + em,
   .label {
     @apply inline-block text-center not-italic prose-sm w-full mt-3 mb-6 px-4 md:px-16;
   }
 
-  p img + em {
+  p :is(img, .article-image-trigger) + em {
     @apply block mx-auto px-4;
     max-width: min(100%, 32rem);
   }
