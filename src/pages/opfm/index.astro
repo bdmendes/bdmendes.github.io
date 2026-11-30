@@ -1,0 +1,27 @@
+---
+import OpfmLayout from "@layouts/OpfmLayout.astro";
+import { getCollection } from "astro:content";
+import { extractDate, sortedByDate } from "../../lib/util";
+
+const posts = sortedByDate(await getCollection("opfm"));
+const years = Map.groupBy(posts, (p) => extractDate(p.id).getFullYear());
+const slug = (id: string) => id.split("/").pop()!;
+---
+
+<OpfmLayout title="Arquivo">
+  {
+    [...years].map(([year, entries]) => (
+      <section>
+        <h2>{year}</h2>
+        <ul>
+          {entries.map((p) => (
+            <li>
+              <time datetime={slug(p.id).slice(0, 10)}>{slug(p.id).slice(0, 10).split("-").reverse().join(".")}</time>
+              <a href={"/opfm/" + slug(p.id)}>{p.data.title}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</OpfmLayout>

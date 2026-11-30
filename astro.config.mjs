@@ -20,7 +20,7 @@ export default defineConfig({
   },
   integrations: [
     icon(),
-    sitemap(),
+    sitemap({ filter: (page) => !page.includes("/opfm") }),
     pagefind({
       indexConfig: {
         excludeSelectors: [".pagefind-exclude"],

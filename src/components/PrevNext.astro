@@ -1,7 +1,7 @@
 ---
 import { Icon } from "astro-icon/components";
 
-export type NavLink = { title: string; url: string; status?: "green" | "grey" | "red" };
+export type NavLink = { title: string; url: string; status?: "green" | "grey" | "red"; egg?: boolean };
 
 export interface Props {
   prev?: NavLink;
@@ -18,13 +18,13 @@ const statusColor = { green: "bg-green-600", grey: "bg-gray-400", red: "bg-red-4
   (prev || next) && (
     <nav id="prevnext" class={`flex justify-between gap-8 py-1 no-print pagefind-exclude ${className}`} aria-label={label}>
       {prev ? (
-        <a href={prev.url} rel="prev" class="group justify-self-start relative isolate before:absolute before:-inset-3 before:-z-10 before:rounded-field before:transition-[background-color,box-shadow] hover:before:bg-hover hover:before:gloss max-w-[60%]" data-fit>
+        <a href={prev.url} rel="prev" class={`group justify-self-start relative isolate before:absolute before:-inset-3 before:-z-10 before:rounded-field before:transition-[background-color,box-shadow] hover:before:bg-hover hover:before:gloss max-w-[60%]${prev.egg ? " egg" : ""}`} data-fit>
           <span class="flex w-fit items-center gap-1 text-sm text-subtle mb-1.25" data-fit-part><Icon name="mdi:arrow-left" size="14" />Previous</span>
           <span class="block font-bold leading-snug text-balance text-muted transition-colors group-hover:text-primary"><span data-fit-part>{prev.title}{prev.status && <span aria-hidden="true" class={`status ml-2 align-middle ${statusColor[prev.status]}`} />}</span></span>
         </a>
       ) : <span />}
       {next && (
-        <a href={next.url} rel="next" class="group justify-self-end text-right relative isolate before:absolute before:-inset-3 before:-z-10 before:rounded-field before:transition-[background-color,box-shadow] hover:before:bg-hover hover:before:gloss max-w-[60%]" data-fit>
+        <a href={next.url} rel="next" class={`group justify-self-end text-right relative isolate before:absolute before:-inset-3 before:-z-10 before:rounded-field before:transition-[background-color,box-shadow] hover:before:bg-hover hover:before:gloss max-w-[60%]${next.egg ? " egg" : ""}`} data-fit>
           <span class="flex w-fit ml-auto items-center gap-1 text-sm text-subtle mb-1.25" data-fit-part>Next<Icon name="mdi:arrow-right" size="14" /></span>
           <span class="block font-bold leading-snug text-balance text-muted transition-colors group-hover:text-primary"><span data-fit-part>{next.status && <span aria-hidden="true" class={`status mr-2 align-middle ${statusColor[next.status]}`} />}{next.title}</span></span>
         </a>
@@ -47,3 +47,31 @@ const statusColor = { green: "bg-green-600", grey: "bg-gray-400", red: "bg-red-4
   document.fonts.ready.then(fit);
   addEventListener("resize", fit);
 </script>
+
+<style>
+  .egg {
+    --egg: rgb(134, 172, 88);
+    align-self: center;
+    font-family: "Comic Sans MS", "Chalkboard SE", "Comic Neue", cursive;
+    rotate: -1deg;
+  }
+
+  :global([data-theme="paper"]) .egg {
+    --egg: #4a6b1f;
+  }
+
+  .egg::before {
+    background: color-mix(in oklab, var(--egg) 10%, transparent);
+    border: 1.5px dashed color-mix(in oklab, var(--egg) 55%, transparent);
+    border-radius: 1rem;
+    bottom: -1rem;
+  }
+
+  .egg:hover::before {
+    background: color-mix(in oklab, var(--egg) 16%, transparent);
+  }
+
+  .egg .font-bold {
+    color: var(--egg);
+  }
+</style>

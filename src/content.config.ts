@@ -94,10 +94,19 @@ const cvCollection = defineCollection({
     }),
 });
 
+const opfmCollection = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./content/opfm" }),
+  schema: () =>
+    z.object({
+      title: z.string(),
+    }),
+});
+
 export const collections = {
   blog: blogCollection,
   writing: writingCollection,
   artifacts: artifactsCollection,
   chess: chessGamesCollection,
   cv: cvCollection,
+  opfm: opfmCollection,
 };
