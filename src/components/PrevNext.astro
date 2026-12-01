@@ -1,5 +1,7 @@
 ---
 import { Icon } from "astro-icon/components";
+import "@fontsource/comic-neue/latin-400.css";
+import "@fontsource/comic-neue/latin-700.css";
 
 export type NavLink = { title: string; url: string; status?: "green" | "grey" | "red"; egg?: boolean };
 
@@ -52,7 +54,7 @@ const statusColor = { green: "bg-green-600", grey: "bg-gray-400", red: "bg-red-4
   .egg {
     --egg: rgb(134, 172, 88);
     align-self: center;
-    font-family: "Comic Sans MS", "Chalkboard SE", "Comic Neue", cursive;
+    font-family: "Comic Neue", cursive;
     rotate: -1deg;
   }
 
@@ -73,5 +75,6 @@ const statusColor = { green: "bg-green-600", grey: "bg-gray-400", red: "bg-red-4
 
   .egg .font-bold {
     color: var(--egg);
+    -webkit-text-stroke: 0.4px currentColor;
   }
 </style>
