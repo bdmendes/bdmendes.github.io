@@ -69,8 +69,10 @@ const statusColor = { green: "bg-green-600", grey: "bg-gray-400", red: "bg-red-4
     bottom: -1rem;
   }
 
-  .egg:hover::before {
-    background: color-mix(in oklab, var(--egg) 16%, transparent);
+  @media (hover: hover) {
+    .egg:hover::before {
+      background: color-mix(in oklab, var(--egg) 16%, transparent);
+    }
   }
 
   .egg .font-bold {
