@@ -22,6 +22,6 @@ Traduções do blog (outras línguas excepto português): Microsoft® Web Transl
 
 Widgets: Google® Gadgets
 
-Funcionalidaes e navegação do blog: Sapo Blogs
+Funcionalidades e navegação do blog: Sapo Blogs
 
 Autor do blog: Bruno Daniel Mendes

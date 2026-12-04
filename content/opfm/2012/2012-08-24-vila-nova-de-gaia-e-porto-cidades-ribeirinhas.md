@@ -4,13 +4,13 @@ title: "Vila Nova de Gaia e Porto, cidades ribeirinhas"
 
 Depois de um período de descanso "blogueiro", aqui estou para mostrar algumas fotografias que capturei juntamente com a minha família quando fomos visitar uma das cidades vizinhas do Porto: Vila Nova de Gaia.
 
-Pela passagem do Porto para esta maravilhosa localidade, deliciámo-nos com o magnífico rio Douro, em cujo caudal diversos barcos de turistas vagueavam com o objetivo de conhcer a beleza que é a "capital" do norte.
+Pela passagem do Porto para esta maravilhosa localidade, deliciámo-nos com o magnífico rio Douro, em cujo caudal diversos barcos de turistas vagueavam com o objetivo de conhecer a beleza que é a "capital" do norte.
 
 A também bonita ponte D. Luís enquadra-se com o resto da paisagem urbana, que é lindíssima: tanto do lado da invicta como do lado gaiense.
 
 ![](./2012-08-24-vila-nova-de-gaia-e-porto-cidades-ribeirinhas-1.jpg)
 
-Após termos sido levados pela magnificência da paisagem ribeirinha, decidimos permite que a mesma nos domasse complatamente.
+Após termos sido levados pela magnificência da paisagem ribeirinha, decidimos permitir que a mesma nos domasse completamente.
 
 Decidimos fazer uma pequena viagem de teleférico, a qual valeu imenso pelos momentos mágicos que registei.
 

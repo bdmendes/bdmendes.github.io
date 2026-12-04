@@ -18,4 +18,4 @@ Chegamos a casa ao final da tarde. Eu tinha fome...
 
 O tempo também ajudou muito. Estava muito sol, ao contrário da maioria dos dias que tinham passado!
 
-Espero que também tenha tido uma boa Páscoa. Este foi o dia da resssureição de Jesus, ocasião de alegria. Portanto, esse dia tem que ser alegre.
+Espero que também tenha tido uma boa Páscoa. Este foi o dia da ressurreição de Jesus, ocasião de alegria. Portanto, esse dia tem que ser alegre.

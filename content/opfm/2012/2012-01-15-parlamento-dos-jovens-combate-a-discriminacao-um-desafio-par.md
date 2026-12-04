@@ -4,7 +4,7 @@ title: "Parlamento dos jovens - Combate à discriminação, um desafio para os a
 
 ![](./2012-01-15-parlamento-dos-jovens-combate-a-discriminacao-um-desafio-par-1.png)
 
-Nesta semana decorreu nas escolas portuguesas o projeto "Parlamento dos Jovens" que tinha como objetivo desafiar os alunos a propôr medidas a implantar na escola e no país que visassem o combate contra a discriminação, simulando a vida de um político. Os concorrentes teriam de combater entre si para ganharem as eleições e conseguirem dominar a escola.
+Nesta semana decorreu nas escolas portuguesas o projeto "Parlamento dos Jovens" que tinha como objetivo desafiar os alunos a propor medidas a implantar na escola e no país que visassem o combate contra a discriminação, simulando a vida de um político. Os concorrentes teriam de combater entre si para ganharem as eleições e conseguirem dominar a escola.
 
 A quem quisesse concorrer ser-lhe-ia dada uma lista, com letras do alfabeto (lista A, lista B, lista C, etc).
 

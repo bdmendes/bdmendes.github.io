@@ -4,7 +4,7 @@ title: "Páscoa e aniversário, no mesmo dia!"
 
 ![](./2011-04-24-pascoa-e-aniversario-no-mesmo-dia-1.jpg)
 
-Não parece, mas a Páscoa é já hoje (o tempo passa tão rápido!). Só que este ano vai ser uma Páscoa diferente, porque também há outra celebrção importante que não tem haver com Jesus a festejar nesse dia.
+Não parece, mas a Páscoa é já hoje (o tempo passa tão rápido!). Só que este ano vai ser uma Páscoa diferente, porque também há outra celebração importante que não tem a ver com Jesus a festejar nesse dia.
 
 ![](./2011-04-24-pascoa-e-aniversario-no-mesmo-dia-2.jpg)
 

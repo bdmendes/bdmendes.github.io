@@ -8,7 +8,7 @@ title: "Uma aventura por Jugueiros"
 
 No passado fim de semana fui, juntamente com a minha família e alguns amigos, aventurar-me por uma caminhada de cerca de 10km pela freguesia de Jugueiros, Felgueiras. Choveu intensamente.
 
-Pelo caminho florestal fomos avistando o rio e bonitos espécimes botânicos. Foi agradável, apesar da meteorologia que muitas vezes nos desanimou. Parámos por vários lugares lindíssimos que não conhcíamos no concelho de Felgueiras, incluindo uma casa tradicional muito bonita.
+Pelo caminho florestal fomos avistando o rio e bonitos espécimes botânicos. Foi agradável, apesar da meteorologia que muitas vezes nos desanimou. Parámos por vários lugares lindíssimos que não conhecíamos no concelho de Felgueiras, incluindo uma casa tradicional muito bonita.
 
 Com espírito aventureiro e resistindo várias vezes à vontade de desistir, conseguimos chegar ao fim daquele percurso, embora encharcados...
 

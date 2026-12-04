@@ -14,7 +14,7 @@ Por esta altura avistávamos o carro 0. Já que este anuncia que a partida está
 
 ![](./2012-03-25-emocoes-fortes-no-wrc-de-fafe-3.jpg)
 
-Dois ou três minutos depois, passou o primeiro carro! Era clássico e nós achamos piada pois já não víamos este carro à muito tempo, quanto mais ao vivo! O carro vinha a tanta velocidade que mal conseguíamos vê-lo. O coração até começava a bater e rapidamente chegaram as emoções fortes, o divertimento extremo e a vontade de ver passar mais.
+Dois ou três minutos depois, passou o primeiro carro! Era clássico e nós achamos piada pois já não víamos este carro há muito tempo, quanto mais ao vivo! O carro vinha a tanta velocidade que mal conseguíamos vê-lo. O coração até começava a bater e rapidamente chegaram as emoções fortes, o divertimento extremo e a vontade de ver passar mais.
 
 ![](./2012-03-25-emocoes-fortes-no-wrc-de-fafe-4.jpg)
 
@@ -40,7 +40,7 @@ Ver este carro ao vivo a todo o gás é totalmente diferente do que vê-lo em fo
 
 De seguida chegou o "rei" do WRC.
 
-Sebastian Loeb guiava o esplenderoso Citroën DS3. Este carro impressionou-nos, principalmente, com o "voo" que fez no "salto da pedra sentada".
+Sébastien Loeb guiava o esplendoroso Citroën DS3. Este carro impressionou-nos, principalmente, com o "voo" que fez no "salto da pedra sentada".
 
 O heptacampeão do mundo guiava com agilidade o WRC da Citroën. Logo percebemos a razão pela qual ele já tinha ganho o campeonato tantas vezes.
 
@@ -48,7 +48,7 @@ Lindo! O melhor WRC da atualidade!
 
 ![](./2012-03-25-emocoes-fortes-no-wrc-de-fafe-8.jpg)
 
-No fim do rally ainda houve tempo para darmos uma olhadela no parque de assistência das marcas. Aí conhecemos pessoalmente alguns pilotos mundiais, como Dani Sordo, Latvala e Sebastian Loeb.
+No fim do rally ainda houve tempo para darmos uma olhadela no parque de assistência das marcas. Aí conhecemos pessoalmente alguns pilotos mundiais, como Dani Sordo, Latvala e Sébastien Loeb.
 
 De seguida, os carros passaram nas estradas para fotos e claro que não resistimos a tirar algumas, tais como esta. Mostro agora um vídeo feito por mim com os melhores momentos deste rally.
 

@@ -6,7 +6,7 @@ title: "Bem-vindo, Paulo Fonseca!"
 
 É um homem novo e calmo. Levou o Paços de Ferreira à Liga Milionária, numa época cujo principal objetivo era a manutenção na 1ª Liga.
 
-Trasformou o futebol da equipa pacense, tornando-o organizado, eficaz e apelativo. Esperemos que faça o mesmo no FC Porto!
+Transformou o futebol da equipa pacense, tornando-o organizado, eficaz e apelativo. Esperemos que faça o mesmo no FC Porto!
 
 O nosso novo mister até já fala à dragão:
 

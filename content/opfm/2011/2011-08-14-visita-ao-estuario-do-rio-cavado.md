@@ -5,7 +5,7 @@ title: "Visita ao estuário do rio Cávado"
 Na última sexta-feira visitei o estuário do rio Cávado.
  Começamos por saber algumas coisas novas sobre o rio. Soubemos porquê que o rio tem um caudal fraco, as diferentes variedades de aves e plantas, e ainda outros factos que jamais pensaríamos.
 
-O rio, na sua foz, junto à cidade de Esponde, tem um caudal mais fraco do que há cerca de 40/50 anos devido ao excessivo número de barragens a montante.
+O rio, na sua foz, junto à cidade de Esposende, tem um caudal mais fraco do que há cerca de 40/50 anos devido ao excessivo número de barragens a montante.
  O rio Cávado nasce na serra do Larouco, junto à fronteira entre Portugal e Espanha, na fonte da Pipa, a uma altitude próxima de 1520 metros, passando por concelhos como Montalegre, Vieira do Minho, Braga e Barcelos.
  O rio faz um percurso de 135 km desde a nascente à sua foz.
  Desagua no Oceano Atlântico, na cidade de Esposende.

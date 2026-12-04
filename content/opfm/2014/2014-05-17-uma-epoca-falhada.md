@@ -10,7 +10,7 @@ A época começou com a saída de James, Moutinho e Vítor Pereira. Os dois prim
 
 Contratou-se um jovem e promissor treinador, Paulo Fonseca, vindo do Paços de Ferreira, que tinha terminado num fantástico 3º lugar.
 
-Durante toda a época a instabilidade no 11 foi enorme, os jogadores não suaram a camilosa e os erros foram constantes em todos os setores. O FCP não tinha fio de jogo, jogadores de elite não sabiam o que fazer à bola e sofríamos imensos golos.
+Durante toda a época a instabilidade no 11 foi enorme, os jogadores não suaram a camisola e os erros foram constantes em todos os setores. O FCP não tinha fio de jogo, jogadores de elite não sabiam o que fazer à bola e sofríamos imensos golos.
 
 Chegamos a ter 5 pontos de vantagem sobre o Benfica e acabamos a 13 pontos, no terceiro lugar (que nos obriga a disputar o playoff de acesso à Champions, na próxima época).
 
@@ -24,6 +24,6 @@ Para a história fica uma época falhada a todos os níveis, com um futebol med�
 
 ![](./2014-05-17-uma-epoca-falhada-2.jpg)
 
-Para o ano está assegurado Lopetegui. É um treinador espanhol, novato em clubes mas experiente em seleções júniores, que se espera ter a mística necessária para treinar um clube como o Futebol Clube do Porto. O futuro será novamente azul e branco, esperemos.
+Para o ano está assegurado Lopetegui. É um treinador espanhol, novato em clubes mas experiente em seleções juniores, que se espera ter a mística necessária para treinar um clube como o Futebol Clube do Porto. O futuro será novamente azul e branco, esperemos.
 
 É necessário contratar grandes jogadores e dar aos atuais a motivação de que necessitam!

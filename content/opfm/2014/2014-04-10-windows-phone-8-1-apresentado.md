@@ -30,7 +30,7 @@ Foi ainda acrescentada uma opção que permite que seja adicionada uma coluna ex
 
 O Centro de notificações é uma funcionalidade já existente nos outros SO móveis e que a Microsoft teimava em não incluir no seu sistema, devido "à igual utilidade dos Live Tiles". Agora voltou atrás e incluiu essa funcionalidade no seu sistema, mas bem ao seu estilo.
 
-Neste centro será possível adicionar 4/5 atalhos personalizados para configurações do smartphone (como WiFi e rotação do ecrã); bem como obter notificações do que tem acontecido no dispositivo, de aplicações afixadas ou não no Ínicio.
+Neste centro será possível adicionar 4/5 atalhos personalizados para configurações do smartphone (como WiFi e rotação do ecrã); bem como obter notificações do que tem acontecido no dispositivo, de aplicações afixadas ou não no Início.
 
 Será de facto muito útil.
 

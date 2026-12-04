@@ -6,7 +6,7 @@ No passado fim de semana fui experimentar andar na Ecopista do Tâmega, experiê
 
 Este caminho vai do centro do concelho de Amarante até ao limite do mesmo, neste caso, até à Chapa. Sendo proveniente de antigas linhas férreas, o caminho é largo e confortável para caminhadas: são 9km verdadeiramente relaxantes.
 
-Lindas paisagens verdejantes rodeaim estas paragens. É a vegetação que dá um ar natural à pasaigem, na qual se destacam diferentes tons de verde muito bonitos.
+Lindas paisagens verdejantes rodeiam estas paragens. É a vegetação que dá um ar natural à paisagem, na qual se destacam diferentes tons de verde muito bonitos.
 
 A única distração é o chilrear dos passarinhos, que nos cumprimentam alegremente. O doce som do rio Tâmega envolve-nos completamente numa viagem sem fim.
 

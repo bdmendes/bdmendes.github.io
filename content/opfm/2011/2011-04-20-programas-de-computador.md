@@ -18,7 +18,7 @@ Antivírus: [Avast Free](hhttp://www.avast.com/pt-pt/free-antivirus-download "Ac
 
 Conversação: [Windows Live Messenger](https://arquivo.pt/wayback/20120120230111/http://explore.live.com/windows-live-messenger?os=winxp "Aceder ao site")
 
-Otimização de computador: [CCleaner](https://arquivo.pt/wayback/20120120230111/http://www.piriform.com/ccleaner "Aceder ao site"), [Deffragler](https://arquivo.pt/wayback/20120120230111/http://www.piriform.com/defraggler "Aceder ao site")
+Otimização de computador: [CCleaner](https://arquivo.pt/wayback/20120120230111/http://www.piriform.com/ccleaner "Aceder ao site"), [Defraggler](https://arquivo.pt/wayback/20120120230111/http://www.piriform.com/defraggler "Aceder ao site")
 
 Navegador: [Internet Explorer](https://arquivo.pt/wayback/20120120230111/http://windows.microsoft.com/pt-PT/internet-explorer/products/ie/home "Aceder ao site"), [Firefox](https://arquivo.pt/wayback/20120120230111/http://www.mozilla-europe.org/pt/ "Aceder ao site")
 

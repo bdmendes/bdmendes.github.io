@@ -6,7 +6,7 @@ title: "Tecn'olhar: Uma nova era na informática - Windows 8 (I)"
 
 Estou também a renovar o aspeto gráfico do blogue.
 
-A primeira rubrica desta nova "era blogueira" é intitulada de "tecn'olhar". Como aprecio tanto tecnologias e inovação, vou partilhar convosco os meus conhecimentos e o meu entusiamo. Espero que gostem! Neste primeiro texto irei falar-vos do novo sistema operativo da Microsoft, o Windows 8.
+A primeira rubrica desta nova "era blogueira" é intitulada de "tecn'olhar". Como aprecio tanto tecnologias e inovação, vou partilhar convosco os meus conhecimentos e o meu entusiasmo. Espero que gostem! Neste primeiro texto irei falar-vos do novo sistema operativo da Microsoft, o Windows 8.
 
 ![](./2013-01-05-tecn-olhar-uma-nova-era-na-informatica-windows-8-i-1.png)
 

@@ -4,7 +4,7 @@ title: "\"Uma aventura nas férias grandes\" - Resumo rápido"
 
 Hoje farei um pequeno resumo do livro "Uma aventura nas férias grandes", de Ana Maria Magalhães e Isabel Alçada. É ilustrado por Arlindo Fagundes e editado pela "Caminho". Podem encontrá-lo em super e hipermercados e, claro, na biblioteca.
 
-Tudo começou quando, por engano, as gémeas entregaram a televisão avariada a ladrões, que fingiam ser mecânicos. O grupo tenteu investigar mas não encontrou nada.
+Tudo começou quando, por engano, as gémeas entregaram a televisão avariada a ladrões, que fingiam ser mecânicos. O grupo tentou investigar mas não encontrou nada.
 
 Entretanto, Chico chega a casa com a notícia de que o seu primo Luís Miguel vinha passar uns dias na sua casa. No início, Chico encarou mal a situação, mas, quando o conheceu, simpatizou com ele.
 
@@ -16,7 +16,7 @@ Os pais de Pedro necessitavam de uma televisão para ver o campeonato de ténis 
 
 Por essa altura, Pedro convidara Luís Miguel para dormir uma noite na sua casa alugada. Durante a noite, os nossos dois heróis veem, a partir da janela, uma quadrilha a assaltar a loja do Sr. Bernardo. Eles correm para avisar o Senhor, com grande surpresa, era o próprio a assaltar a loja. Bateram-lhes e meteram-nos, fechados, numa cave.
 
-Já de madrugada, Pedro consegue mover o catavento que se encontrava por cima da loja e os amigos interpretam esse jesto como um sinal de socorro. Chico, Teresa e Luísa resgataram Pedro e Luís Miguel e denunciaram a situação à polícia, que imediatamente chegou e acabou com a violência entre o grupo, o Sr. Bernardo e a mulher. Eles foram presos.
+Já de madrugada, Pedro consegue mover o catavento que se encontrava por cima da loja e os amigos interpretam esse gesto como um sinal de socorro. Chico, Teresa e Luísa resgataram Pedro e Luís Miguel e denunciaram a situação à polícia, que imediatamente chegou e acabou com a violência entre o grupo, o Sr. Bernardo e a mulher. Eles foram presos.
 
 Recomendo a leitura deste livro. É muito emocionante e está muito bem escrito. Ação não falta!
 

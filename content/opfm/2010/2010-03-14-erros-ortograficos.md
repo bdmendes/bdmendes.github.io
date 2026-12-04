@@ -2,7 +2,7 @@
 title: "Erros Ortográficos"
 ---
 
-Hoje em dia, as pessoas dão muitos erros ortográficos, ou seja, erros ao escrever uma palvara.
+Hoje em dia, as pessoas dão muitos erros ortográficos, ou seja, erros ao escrever uma palavra.
 
 ![](./2010-03-14-erros-ortograficos-1.jpg)
 

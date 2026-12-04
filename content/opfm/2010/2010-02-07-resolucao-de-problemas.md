@@ -4,7 +4,7 @@ title: "Resolução de problemas"
 
 Este blog vai corrigindo problemas, mas, no entanto, se não conseguir visualizar corretamente alguma parte do blog, poderá, provisoriamente, resolvê-lo:
 
-Como o único navegador que eu registei imcompatibilidade foi o Internet Explorer, apresento aqui a solução:
+Como o único navegador que eu registei incompatibilidade foi o Internet Explorer, apresento aqui a solução:
 
 1-Clique no botão "Vista de Compatibilidade"
 

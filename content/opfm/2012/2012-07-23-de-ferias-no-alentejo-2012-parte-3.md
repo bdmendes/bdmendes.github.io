@@ -38,7 +38,7 @@ No alto da torre de menagem avistámos uma bonita paisagem, a qual vale a pena v
 
 ![](./2012-07-23-de-ferias-no-alentejo-2012-parte-3-8.jpg)
 
-E agora a tão esperada surpresa! Na praia fluvial em frente ao hotel onde estivemos alojados, estavam quase sempre uns patinhos que davam alegria à praia. Eram muito engraçados: de manhã, quando sentiam o cheirinho do pão cozido do pequenoalmoço do hotel, voavam até lá e nós passávamos a ter companhia! Estavam sempre junto à janela.
+E agora a tão esperada surpresa! Na praia fluvial em frente ao hotel onde estivemos alojados, estavam quase sempre uns patinhos que davam alegria à praia. Eram muito engraçados: de manhã, quando sentiam o cheirinho do pão cozido do pequeno-almoço do hotel, voavam até lá e nós passávamos a ter companhia! Estavam sempre junto à janela.
 
 Durante a tarde, eles encontravam-se permanentemente em grupo na praia e eu adorei dar-lhes comida. Adorei este e os outros patinhos! Eram muito bonitos!
 

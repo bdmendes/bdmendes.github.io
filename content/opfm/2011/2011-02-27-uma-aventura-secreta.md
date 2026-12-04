@@ -6,7 +6,7 @@ Antes de mais, peço desculpa pelo período em que o blog esteve sem escrever ao
 
 Hoje acabei de ler "Uma aventura secreta", de Isabel Alçada e Ana Maria Magalhães.
 
-É um livro muito intressante porque retrata uma aventura de uma técnica secreta chamada sairó.
+É um livro muito interessante porque retrata uma aventura de uma técnica secreta chamada sairó.
 
 Depois de terem aprendido sairó, as crianças aventuram-se para outras paragens e comunicam com lobos.
 

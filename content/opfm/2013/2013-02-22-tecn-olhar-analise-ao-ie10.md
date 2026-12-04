@@ -6,7 +6,7 @@ Hoje decidi começar o dia a escrever-vos um post, desta vez sobre tecnologia. A
 
 INTERFACE METRO
 
-Foi neste requesito que, na minha opinião, o novo Internet Explorer se saiu melhor. Quando não está a ser necessária, a interface é oculta automaticamente, dando à web toda a sua beleza.
+Foi neste requisito que, na minha opinião, o novo Internet Explorer se saiu melhor. Quando não está a ser necessária, a interface é oculta automaticamente, dando à web toda a sua beleza.
 
 O botão do lado direito do rato ou o deslizar do dedo desde o topo do ecrã (em tablets) fazem aparecer a simples e moderna interface, que nos dá uma  útil pré-visualização dos separadores. Os botões de navegação são simples e permitem fazer as tarefas típicas de um navegador muito rapidamente, tais como adicionar um site aos favoritos ou recuar de página.
 

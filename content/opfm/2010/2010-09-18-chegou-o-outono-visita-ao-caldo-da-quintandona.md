@@ -24,6 +24,6 @@ VISITA AO CALDO DE QUINTANDONA
 
 ![Quintandona](./2010-09-18-chegou-o-outono-visita-ao-caldo-da-quintandona-2.jpg)
 
-Na última sexta-feira também fui a uma festa em Penafiel chamada "Caldo da Quintadona".
+Na última sexta-feira também fui a uma festa em Penafiel chamada "Caldo da Quintandona".
 
 Foi divertido, principalmente pela comida!

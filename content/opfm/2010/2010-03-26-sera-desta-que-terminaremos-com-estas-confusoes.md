@@ -4,11 +4,11 @@ title: "Será desta que terminaremos com estas confusões?"
 
 Hoje estava nas aulas quando aconteceu uma confusão. Na terça-feira, a professora de inglês tinha pedido para trazer um ovo com um buraquinho para não ter nada lá dentro. Isto porque em Inglaterra a tradição é a dos coelhos darem ovos e de os esconder.
 
-A maioria esquceu-se, mas tiveram sorte... Eu também me esqueci.
+A maioria esqueceu-se, mas tiveram sorte... Eu também me esqueci.
 
 A maioria dos alunos que trouxe ovos trouxeram 4 ou 5 ovos, emprestando aos amigos.
 
-Só que eu não sabia que estavam a emprestar uns aos outros. Então, quando soube, já era tarde. Todos os estudantes que trouxeram já tinham emprestado a muita gente e só tinham ovos para eles, já indisponíves para me emprestar um ovo.
+Só que eu não sabia que estavam a emprestar uns aos outros. Então, quando soube, já era tarde. Todos os estudantes que trouxeram já tinham emprestado a muita gente e só tinham ovos para eles, já indisponíveis para me emprestar um ovo.
 
 Havia lá um aluno que até me queria emprestar. Só que também não tinha.
 

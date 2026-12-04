@@ -19,11 +19,11 @@ Poupar água:
 3. Fecha bem as torneiras.
 4. [Veja mais regras aqui.](https://arquivo.pt/wayback/20120120230123/http://www.quercus.pt/scid/webquercus/defaultArticleViewOne.asp?categoryID=632&articleID=2530)
 
-Poupar eletrecidade:
+Poupar eletricidade:
 
 1. Desliga sempre as luzes.
-2. Desliga sempre os televisores e outro tipo de eletrodomésticos do género quando não os estivereres a utilizar.
-3. Substitui todas as lâmpadas, sempre que possível, para lámpadas incadescentes.
+2. Desliga sempre os televisores e outro tipo de eletrodomésticos do género quando não os estiveres a utilizar.
+3. Substitui todas as lâmpadas, sempre que possível, para lâmpadas incandescentes.
 4. [Veja mais regras aqui.](https://arquivo.pt/wayback/20120120230123/http://casasapo.blogs.sapo.pt/33513.html)
 
 Espero que tenham gostado!

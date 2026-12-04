@@ -1,10 +1,10 @@
 ---
-title: "Nova versão do CClenear"
+title: "Nova versão do CCleaner"
 ---
 
 ![](./2010-11-06-nova-versao-do-cclenear-1.jpg)
 
-Para quem ainda não sabe, CClenear é um programa de limpeza e manutenção do computador e que torna o PC mais rápido e estável.
+Para quem ainda não sabe, CCleaner é um programa de limpeza e manutenção do computador e que torna o PC mais rápido e estável.
 
 Corrige erros comuns, limpa caches de programas que não são nada necessárias e adianta o desempenho do computador e ainda pode retirar, activar ou desactivar programas do arranque, desinstalar programas que não precisa e gerir pontos de restauro ou então limpar a unidade (atenção, não faça isto a menos que saiba o que está a fazer).
 

@@ -2,7 +2,7 @@
 title: "Visita de Estudo a Aveiro"
 ---
 
-Na última sexta-feira, alguns alunos da Escola EB1 Calvário Várzea (incluindo eu) fomosa uma Visita de Estudo de final de ano, que se realizou em Aveiro.
+Na última sexta-feira, alguns alunos da Escola EB1 Calvário Várzea (incluindo eu) fomos a uma Visita de Estudo de final de ano, que se realizou em Aveiro.
 
 Visitamos as salinas, a Costa Nova, o Museu Marítimo de Ílhavo, o navio - museu S. André e a praia.
 

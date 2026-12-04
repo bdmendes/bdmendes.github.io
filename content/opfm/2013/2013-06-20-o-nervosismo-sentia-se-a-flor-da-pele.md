@@ -1,5 +1,5 @@
 ---
-title: "O nervosimo sentia-se à flor da pele"
+title: "O nervosismo sentia-se à flor da pele"
 ---
 
 ![](./2013-06-20-o-nervosimo-sentia-se-a-flor-da-pele-1.jpg)

@@ -6,7 +6,7 @@ title: "Felgueiras, Portugal"
 
 Felgueiras é um concelho português. É constituído por duas cidades: Felgueiras e Lixa; e 2 vilas: Barrosas e Longra.
 
-No dia 13 de Jullho de 1999, Felgueiras foi elevada a cidade. As suas 32 freguesias formam o concelho.
+No dia 13 de Julho de 1999, Felgueiras foi elevada a cidade. As suas 32 freguesias formam o concelho.
 
 ---
 

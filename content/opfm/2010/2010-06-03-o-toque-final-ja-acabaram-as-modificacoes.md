@@ -8,7 +8,7 @@ O que mudou:
 
 » Novo template (modelo): mais simples e com melhor aspecto
 
-» Novas funcionalidades: possiblidade de não ouvir a rádio integrada (opção pré-definida); arquivo do blog noutras línguas; novo contador de visitas; links RSS e outros
+» Novas funcionalidades: possibilidade de não ouvir a rádio integrada (opção pré-definida); arquivo do blog noutras línguas; novo contador de visitas; links RSS e outros
 
 » Título novo: antigamente, o título do blog era o meu nome, mas achei muito pouco criativo, portanto mudei para "Olhar profundo, factos do mundo"
 

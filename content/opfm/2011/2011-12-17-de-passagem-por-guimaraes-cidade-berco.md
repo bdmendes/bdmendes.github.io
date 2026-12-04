@@ -20,11 +20,11 @@ Os passeios foram alargados, a fonte foi mudada de lugar, foi retirado o jardim 
 
 ![](./2011-12-17-de-passagem-por-guimaraes-cidade-berco-4.jpg)
 
-Mais tarde, passamos por outro parque da cidade que também foi recuperadado. Até esta fonte está requalificada, e nós gostamos muito. Este parque ficou lindíssimo. Bom para andar de skate, bom para caminhar e bom para correr. Tinha um piso muito engraçado, com pedras pequeninas.
+Mais tarde, passamos por outro parque da cidade que também foi recuperado. Até esta fonte está requalificada, e nós gostamos muito. Este parque ficou lindíssimo. Bom para andar de skate, bom para caminhar e bom para correr. Tinha um piso muito engraçado, com pedras pequeninas.
 
 ![](./2011-12-17-de-passagem-por-guimaraes-cidade-berco-5.jpg)
 
-Mas não pensem que só visitamos sítios recuperados! Também passamos por outro lugar bonito, que é este que estão a ver. Faz parte do centro histórico da cidade de Guimarães, que é líndissimo. Este centro histórico tem ruas tipicamente antigas, e é um orgulho para nós portugueses, especialmente para os vimaranenses, que se podem orgulhar de viver num sítio tão belo.
+Mas não pensem que só visitamos sítios recuperados! Também passamos por outro lugar bonito, que é este que estão a ver. Faz parte do centro histórico da cidade de Guimarães, que é lindíssimo. Este centro histórico tem ruas tipicamente antigas, e é um orgulho para nós portugueses, especialmente para os vimaranenses, que se podem orgulhar de viver num sítio tão belo.
 
 ![](./2011-12-17-de-passagem-por-guimaraes-cidade-berco-6.jpg)
 

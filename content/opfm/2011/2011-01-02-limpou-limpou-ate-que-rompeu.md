@@ -12,7 +12,7 @@ Há algumas pessoas que não se preocupam nada com a manutenção do computador.
 
 Certo dia, ligou o computador e apareceram-lhe várias mensagens de erro a dizer que não conseguia iniciar o sistema por falta de um ficheiro essencial ao arranque do sistema operativo.
 
-Felizmente, um dia depois o computador já funcionava e foi só um erro envão. Mas se corresse mal, poderia que ter que ser formatado e assim perder a maioria dos ficheiros.
+Felizmente, um dia depois o computador já funcionava e foi só um erro em vão. Mas se corresse mal, poderia que ter que ser formatado e assim perder a maioria dos ficheiros.
 
 Essa pessoa era eu. Aconteceu-me isso ontem.
 

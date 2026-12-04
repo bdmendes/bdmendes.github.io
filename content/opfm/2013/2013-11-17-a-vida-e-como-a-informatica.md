@@ -10,7 +10,7 @@ Por esta altura, tenho percebido que a vida é um pouco como a informática: qua
 
 O pior de tudo é quando nos apercebemos que, após tentarmos mudar, deparámo-nos com a incoerência e frontalidade dos demais.
 
-E depois chega o momento de fazer o "Restauro do Sistema", que proventura poderia corrigir certos bugs criados com a mudança. O problema é que por vezes, ao explorar o sistema restaurado, encontramos um dispositivo que apresenta problemas de compatibilidade com esta versão e nos remete ao "restauro do restauro", muitas vezes sem o nosso consentimento e vontade...
+E depois chega o momento de fazer o "Restauro do Sistema", que porventura poderia corrigir certos bugs criados com a mudança. O problema é que por vezes, ao explorar o sistema restaurado, encontramos um dispositivo que apresenta problemas de compatibilidade com esta versão e nos remete ao "restauro do restauro", muitas vezes sem o nosso consentimento e vontade...
 
 > Sei que a forma como uso a Língua Portuguesa, que muitos desvalorizam, me vai dar jeito no futuro. Aliás, já está a dar!
 >

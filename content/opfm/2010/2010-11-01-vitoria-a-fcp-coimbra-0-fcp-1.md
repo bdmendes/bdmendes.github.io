@@ -8,7 +8,7 @@ Num campo com condições muito más, o FC Porto consegui estabilizar o resultad
 
 Na 2ª parte, o FCP perdeu muitas oportunidades, por exemplo, o remate ao lado de Hulk, o remate por cima de Falcão ou ainda a grande penalidade falhada por João Moutinho.
 
-E a Académica ia tentando, mas no segundo tempo apenas conseguiu ter espaço para rematar (e logo num remate fortissímo à barra que poderia ser golo) no fim, depois de uma falta cometida pelo FCP que deu origem a um livre.
+E a Académica ia tentando, mas no segundo tempo apenas conseguiu ter espaço para rematar (e logo num remate fortíssimo à barra que poderia ser golo) no fim, depois de uma falta cometida pelo FCP que deu origem a um livre.
 
 Outras das questões foram a arbitragem, que podia ter "apitado" melhor o jogo, pois havia faltas que não era preciso nem se devia apitar.
 

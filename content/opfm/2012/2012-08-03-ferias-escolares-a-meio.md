@@ -4,7 +4,7 @@ title: "Férias escolares a meio"
 
 ![](./2012-08-03-ferias-escolares-a-meio-1.gif)
 
-Sem sequer me aperceber, já estou a meio das férias da escola. É íncrível como o tempo voa! Ainda ontem estava no último dia do ano letivo a despedir-me dos meus amigos...
+Sem sequer me aperceber, já estou a meio das férias da escola. É incrível como o tempo voa! Ainda ontem estava no último dia do ano letivo a despedir-me dos meus amigos...
 
 Aproveito esta ocasião para começar a estudar. Esta semana estou a começar a relembrar as coisas que aprendi durante este etapa da minha carreira como estudante. Já não me lembrava de algumas matérias, confesso... Mas agora estou a trabalhar no duro para voltar a ter os mesmos conhecimentos que tinha no final do ano.
 

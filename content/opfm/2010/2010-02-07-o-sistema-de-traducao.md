@@ -6,6 +6,6 @@ Este blog, desde a versão 3.0.5, incorpora um avançado sistema de tradução q
 
 Também deteta o idioma do seu navegador e, se não for português, após ter carregado completamente o blog, aciona automaticamente o tradutor para o idioma do seu navegador.
 
-Nota: Qualquer gralha ou pequeno erro nos textos pode compremeter logo o sentido da frase ou da palavra noutros idiomas, nesse caso poderá esperar que o erro seja corrigido, algo que se verifica de tempos em tempos por mim.
+Nota: Qualquer gralha ou pequeno erro nos textos pode comprometer logo o sentido da frase ou da palavra noutros idiomas, nesse caso poderá esperar que o erro seja corrigido, algo que se verifica de tempos em tempos por mim.
 
 O sistema de tradução deste blog é oferecido pela Microsoft® Web Translator©.

@@ -8,7 +8,7 @@ title: "Como será a versão 4.0"
 
 O objetivo é ter um blog mais moderno, mais rápido e mais simples e fácil de utilizar.
 
-O novo blog será mais ao menos parecido à imgem da esquerda. Parecido, pois há coisas novas que não estão aí referidas.
+O novo blog será mais ou menos parecido à imagem da esquerda. Parecido, pois há coisas novas que não estão aí referidas.
 
 Por exemplo:
 

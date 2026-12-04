@@ -8,7 +8,7 @@ Dar prioridade a gozos é ridículo, mas acontece devido "ao restauro do restaur
 
 Termos a cabeça nas nuvens devido a estas coisas dá aso a ainda mais problemas.
 
-E depois vêm os típicos remorços, que fazem com que fiquemos mais chateados connosco do que com a(s) pessoa(s) em questão. Chegamos ao ponto em que nos apetece dizer "So wake me up when it's all over"...
+E depois vêm os típicos remorsos, que fazem com que fiquemos mais chateados connosco do que com a(s) pessoa(s) em questão. Chegamos ao ponto em que nos apetece dizer "So wake me up when it's all over"...
 
 [Ver vídeo no YouTube](https://www.youtube.com/watch?v=5y_KJAg8bHI)
 
@@ -18,4 +18,4 @@ E depois vêm os típicos remorços, que fazem com que fiquemos mais chateados c
 
 música:
 
-- Avicci - Wake me up
+- Avicii - Wake me up

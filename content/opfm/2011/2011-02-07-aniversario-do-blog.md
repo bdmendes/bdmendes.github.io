@@ -20,7 +20,7 @@ Para já, mostro as principais mudanças que o blog executou.
 
  » A barra lateral
 
- A barra lateral sofreu algumas mudanças adicionando compatiblidades aos serviços e novas funcionalidades.
+ A barra lateral sofreu algumas mudanças adicionando compatibilidades aos serviços e novas funcionalidades.
 
 » Outras alterações
 

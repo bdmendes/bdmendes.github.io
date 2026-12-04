@@ -2,7 +2,7 @@
 title: "\"Velhos amigos\""
 ---
 
-"Velhos amigos" é uma série transmitada pela RTP 1 aos domingos por volta das 21:30 ou 22:00 horas.
+"Velhos amigos" é uma série transmitida pela RTP 1 aos domingos por volta das 21:30 ou 22:00 horas.
 
 Cada episódio conta uma das muitas aventuras que três idosos têm pelo país.
 

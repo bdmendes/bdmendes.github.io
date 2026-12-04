@@ -8,7 +8,7 @@ Regressou o campeonato nacional de futebol, regressaram as emoções.
 
 Depois de uma vitória folgada frente ao Vitória de Guimarães, para a Supertaça Cândido de Oliveira, os dragões venceram os primeiros dois jogos da Liga. Marcando sempre vários golos e com uma exibição personalizada, viu-se um FC Porto sempre por cima dos adversários. Notou-se, porém, que os laterais fizeram o papel dos extremos, já que estes pecaram por terem descaído para o meio.
 
-Na segunda parte, os portisitas geriram o jogo, circulando bem a bola.
+Na segunda parte, os portistas geriram o jogo, circulando bem a bola.
 
 Entretanto, o Sporting parece ter renascido. Joga muito melhor e é mais eficaz. Ainda não acredito que entre na luta pelo título, mas penso que poderá lutar por um lugar no pódio.
 

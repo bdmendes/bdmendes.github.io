@@ -1,5 +1,5 @@
 ---
-title: "Alexandea Stan - Mr. Saxobeat"
+title: "Alexandra Stan - Mr. Saxobeat"
 ---
 
 [Ver vídeo no YouTube](https://www.youtube.com/watch?v=lAhHNCfA7NI)

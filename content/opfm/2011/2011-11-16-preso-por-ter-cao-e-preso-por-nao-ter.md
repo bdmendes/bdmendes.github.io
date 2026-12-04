@@ -22,7 +22,7 @@ Logo depois apareceram outros sujeitos que se puseram a dizer:
 
 - Olhem aquele velho tão manhoso! A pobre da criança a pé e ele repimpado no burro.
 
-Salta para cima do burro - oredenou o velho ao neto.
+Salta para cima do burro - ordenou o velho ao neto.
 
 Andaram alguns passos e muita gente começou a gritar ameaçadoramente:
 
@@ -34,7 +34,7 @@ Então o avô disse ao neto:
 
 - É para que saibas o que são as línguas do mundo: preso por ter cão e preso por não ter.
 
-"As bocas do mundo", in *Contos Tradicionais Portugueses*, escolhidos e comentados por Carlos de Oliveira e José Gomes Ferreira, Iniciativas Editorias
+"As bocas do mundo", in *Contos Tradicionais Portugueses*, escolhidos e comentados por Carlos de Oliveira e José Gomes Ferreira, Iniciativas Editoriais
 
 Versão publicado no blog simplificada e resumida por Bruno Mendes
 

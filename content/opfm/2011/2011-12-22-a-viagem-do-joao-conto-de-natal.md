@@ -44,7 +44,7 @@ João estava convencido que ele era o Pai Natal, embora tivesse um fato de cor d
 
 Esta pergunta veio mesmo a calhar. Afinal, não tinha nada para fazer e esta era uma boa ocasião para se divertir. Aceitou o desafio, perguntando a si próprio o que iria acontecer. E lá foram eles, no trenó do Pai Natal, em direção ao Pólo Norte.
 
-Ao passarem por França, encontraram um menino chamado António, que era conhecido do Pai Natal. O António também “falava pelos cotovelos”, e por isso era um bom companheiro para o Pai Natal. Ele convidou-os logo a conhecer Paris e eles concordaram, pois isso tornaria a viagem mais divertida. Assim, mostrou-lhes a “Torre Eifel” e o “Museu de Notre Dame”. Todos adoraram. Acharam divertido estar a uma altura tão elevada! Consideraram o museu uma verdadeira obra de arte, pois tinha quadros muito bonitos. Depois despediram-se dele, e agradeceram-lhe a visita guiada.
+Ao passarem por França, encontraram um menino chamado António, que era conhecido do Pai Natal. O António também “falava pelos cotovelos”, e por isso era um bom companheiro para o Pai Natal. Ele convidou-os logo a conhecer Paris e eles concordaram, pois isso tornaria a viagem mais divertida. Assim, mostrou-lhes a “Torre Eiffel” e o “Museu de Notre Dame”. Todos adoraram. Acharam divertido estar a uma altura tão elevada! Consideraram o museu uma verdadeira obra de arte, pois tinha quadros muito bonitos. Depois despediram-se dele, e agradeceram-lhe a visita guiada.
 
 Entre outros países, passaram pela Holanda. Lá encontraram o Tiago, que se apresentou. Estava a nevar intensamente. Parecia mesmo natal! O Tiago mostrou-lhes os famosos moinhos da Holanda, e o João percebeu o porquê de serem tão famosos: eram muito belos! Gostaram de saber como se faziam os cereais antigamente. Mais uma vez, despediram-se e seguiram viagem.
 
@@ -70,7 +70,7 @@ Gilberto?! João nunca pensou que o Pai Natal tinha nome, mas tinha a sua lógic
 
 Ainda houve tempo para o Pai Natal mostrar ao João a sua casa. Ele apresentou-lhe os seus mais fiéis ajudantes: Pedro e José. E estiveram um certo tempo a conversar sobre os presentes que haveriam de dar no natal.
 
-Depois regressaram a casa. Durante a viagem, João lembrou-se que se tinha esquecido de dizer à mãe que ia sair, e já imaginava o “cházinho” que o esperava…
+Depois regressaram a casa. Durante a viagem, João lembrou-se que se tinha esquecido de dizer à mãe que ia sair, e já imaginava o “chazinho” que o esperava…
 
 - Obrigado, Pai Natal, vemo-nos daqui a uns dias, no natal – despediu-se o João.
 

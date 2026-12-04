@@ -10,7 +10,7 @@ Foi o que me aconteceu há pouco tempo, quando descobri uma cópia de um texto d
 
 [O resumo da obra "Uma aventura nas férias grandes"](/opfm/2012-01-25-uma-aventura-nas-ferias-grandes-resumo-rapido), que elaborei no início do ano passado, foi copiado para [http://patriciasalvador123.blogspot.pt/2012/11/resumo-do-livro-uma-aventura-nas-ferias.html](http://patriciasalvador123.blogspot.pt/2012/11/resumo-do-livro-uma-aventura-nas-ferias.html).
 
-A propietária deste blogue nunca me informou sobre esta cópia, nem eu o farei.
+A proprietária deste blogue nunca me informou sobre esta cópia, nem eu o farei.
 
 Infelizmente, estas peripécias não acontecem só aos outros e são muito comuns na sociedade atual.
 

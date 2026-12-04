@@ -14,4 +14,4 @@ Ao longe, as florzinhas brancas pareciam neve, e dava a ideia que ainda era Inve
 
 Foi de facto fantástico ver Resende em Flor, uma pequena vila do norte de Portugal.
 
-Pasamos cerca de uma hora a fotografar as cerejeiras e durante a viagem ainda filmamos um bocadinho das árvores em movimento!
+Passamos cerca de uma hora a fotografar as cerejeiras e durante a viagem ainda filmamos um bocadinho das árvores em movimento!

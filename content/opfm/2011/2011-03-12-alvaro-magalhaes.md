@@ -1,5 +1,5 @@
 ---
-title: "Álavro Magalhães"
+title: "Álvaro Magalhães"
 ---
 
 ![](./2011-03-12-alavro-magalhaes-1.jpg)

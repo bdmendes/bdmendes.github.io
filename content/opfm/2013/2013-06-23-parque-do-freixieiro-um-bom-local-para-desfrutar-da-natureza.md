@@ -1,5 +1,5 @@
 ---
-title: "Parque do Freixiero: um bom local para desfrutar da natureza (e dar uns toques na bola)"
+title: "Parque do Freixieiro: um bom local para desfrutar da natureza (e dar uns toques na bola)"
 ---
 
 ![](./2013-06-23-parque-do-freixiero-um-bom-local-para-desfrutar-da-natureza-1.jpg)
