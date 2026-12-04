@@ -16,18 +16,12 @@ Maior novidade:
 
 O blog é mais rápido porque, antigamente, as imagens eram redimensionadas apenas no editor da plataforma de blog, o que não permitia tirar a qualidade original da imagem, e agora são redimensionadas no editor do computador.
 
-Pode ver o teste feito por um servidor externo aqui.
-
 OUTRAS NOVIDADES:
 
 ![](./2011-05-07-maior-rapidez-na-nova-versao-2.jpg)
 
 - Correção da barra de rolamento no IE9.
-
 - Rádio SW incorporada.
-
 - Youtube novamente incorporado.
-
 - Pequenas correções de bugs e atualizações.
-
 - Atualização da maior parte das cores do blog.
