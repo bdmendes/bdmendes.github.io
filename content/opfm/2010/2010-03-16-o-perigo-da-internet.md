@@ -16,7 +16,9 @@ Há alguns sites que, após o abrir, sem avisar o computador, instala automatica
 
 Para saber mais vá a [http://www.internetsegura.pt](https://arquivo.pt/wayback/20120120230343/http://www.internetsegura.pt)
 
-Os sites tuga, são proibidos. Um dia, para exprimentar, como não sabia as regras, visitei uma delas.  ![](./2010-03-16-o-perigo-da-internet-1.jpg)
+Os sites tuga, são proibidos. Um dia, para exprimentar, como não sabia as regras, visitei uma delas.
+
+![](./2010-03-16-o-perigo-da-internet-1.jpg)
 
 Passado um tempo, recebo um aviso do anti-vírus a dizer que o seu computador tem vírus. Felizmente, consegui removê-los, mas se não conseguisse o compuatdor podia avariar !!
 

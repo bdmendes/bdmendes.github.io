@@ -8,7 +8,7 @@ Navegar na internet nem sempre é bom. Ainda mais quando percebemos que o nosso 
 
 Foi o que me aconteceu há pouco tempo, quando descobri uma cópia de um texto deste blogue noutro site.
 
-[O resumo da obra "Uma aventura nas férias grandes"](/opfm/2012-01-25-uma-aventura-nas-ferias-grandes-resumo-rapido), que elaborei no início do ano passado, foi copiado para [http://patriciasalvador123.blogspot.pt/2012/11/resumo-do-livro-uma-aventura-nas-ferias.html](https://arquivo.pt/wayback/20131224044646/http://patriciasalvador123.blogspot.pt/2012/11/resumo-do-livro-uma-aventura-nas-ferias.html).
+[O resumo da obra "Uma aventura nas férias grandes"](/opfm/2012-01-25-uma-aventura-nas-ferias-grandes-resumo-rapido), que elaborei no início do ano passado, foi copiado para [http://patriciasalvador123.blogspot.pt/2012/11/resumo-do-livro-uma-aventura-nas-ferias.html](http://patriciasalvador123.blogspot.pt/2012/11/resumo-do-livro-uma-aventura-nas-ferias.html).
 
 A propietária deste blogue nunca me informou sobre esta cópia, nem eu o farei.
 

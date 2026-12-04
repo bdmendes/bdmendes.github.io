@@ -56,7 +56,7 @@ Antiga: 2.5
 
 - Maior tamanho da letra.
 
-- Novo sistema de vídeos <iframe>
+- Novo sistema de vídeos `iframe`
 
 - Utilização do novo acordo ortográfico.
 

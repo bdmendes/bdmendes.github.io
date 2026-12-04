@@ -23,9 +23,7 @@ FUNCIONALIDADES
  PRÓS
 
 - Muitíssimo rápido
-
 - Interface amigável
-
 - Speed dial avançado
 
 ![](./2011-09-24-analise-chrome-14-3.gif)
@@ -33,5 +31,4 @@ FUNCIONALIDADES
 CONTRAS
 
 - Pouco seguro
-
 - Acesso difícil aos favoritos

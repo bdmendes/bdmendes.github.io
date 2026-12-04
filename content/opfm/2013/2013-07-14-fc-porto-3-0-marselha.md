@@ -15,5 +15,3 @@ O Marselha também demonstrou ser uma boa equipa, ao criar lances muito perigoso
 Começamos a perceber que o Porto de Paulo Fonseca está aqui para conquistar troféus e fazer uma grande época. Os novos jogadores aparentam ter muito talento e os atletas da época anterior estão mais motivados. Além disso, o treinador parece rodar muito a equipa, o que motivará os jogadores menos utilizados.
 
 Esperemos que o entusiasmo de pré-época valha a pena!
-
-(Avance a publicidade clicando no X)

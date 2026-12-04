@@ -19,13 +19,8 @@ Tirando a possibilidade de se afixar sites ao ecrã Iniciar e a leitura de novos
 PRÓS E CONTRAS
 
 - Enorme rapidez no carregamento do browser e das páginas
-
 - A interface minimalista do Windows 8 permite desfrutar de toda a beleza da web
-
 - Continua a ser um browser seguríssimo contra malware e phishing
-
 - Finalmente foi adotado o corretor ortográfico
-
 - A versão metro põe ao nosso dispor uma navegação muito confortável
-
 - A versão metro não permite instalar suplementos e/ou temas
