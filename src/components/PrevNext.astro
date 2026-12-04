@@ -36,6 +36,18 @@ const statusColor = { green: "bg-green-600", grey: "bg-gray-400", red: "bg-red-4
 }
 
 <script>
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('#prevnext a.egg[href="/opfm"]')) {
+    link.addEventListener("click", (event) => {
+      if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      try {
+        sessionStorage.setItem("opfm-return-to", location.pathname);
+      } catch {
+        // OPFM remains accessible when browser storage is unavailable.
+      }
+    });
+  }
+
   const fit = () => {
     const links = [...document.querySelectorAll<HTMLElement>("[data-fit]")];
     for (const link of links) {
