@@ -4,7 +4,7 @@ title: "Depois da tempestade vem a bonança (esperemos!)"
 
 ![](./2013-11-19-depois-da-tempestade-vem-a-bonanca-esperemos-1.png)
 
-Há dias em que certas distrações nos tiram todo a moral. Dias como o de hoje.
+Há dias em que certas distrações nos tiram toda a moral. Dias como o de hoje.
 
 Mas deixemo-nos de tretas. O dia é de Ronaldo!
 
