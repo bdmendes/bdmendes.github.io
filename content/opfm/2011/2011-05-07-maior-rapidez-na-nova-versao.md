@@ -16,8 +16,6 @@ Maior novidade:
 
 O blog é mais rápido porque, antigamente, as imagens eram redimensionadas apenas no editor da plataforma de blog, o que não permitia tirar a qualidade original da imagem, e agora são redimensionadas no editor do computador.
 
-[Saiba outros truques aqui.](/opfm/2010-02-07-rapidez-no-maximo)
-
 Pode ver o teste feito por um servidor externo aqui.
 
 OUTRAS NOVIDADES:

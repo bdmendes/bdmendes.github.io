@@ -1,4 +1,7 @@
 ---
+import "@fontsource/comic-neue/latin-400.css";
+import "@fontsource/comic-neue/latin-700.css";
+
 // A simplified take on the "SouGrande" SAPO Blogs template the old blog used in 2010.
 export interface Props {
   title: string;
@@ -39,7 +42,7 @@ const { title } = Astro.props;
     padding: 0 1.25rem;
     background: #4d7829;
     color: #fff;
-    font: 18px/1.7 system-ui, sans-serif;
+    font: 18px/1.7 "Comic Neue", cursive;
   }
 
   header > p > a {

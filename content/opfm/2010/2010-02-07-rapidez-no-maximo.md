@@ -14,6 +14,4 @@ Qual a razão de tanta rapidez do blog com tantos widgets que demoram a carregar
 
 » Em último lugar, não contrarie as definições da personalização do blog. Por exemplo, se na personalização tiver posto 13 px, não ponha 14px no editor de posts. Porque assim, o blog carrega o da personalização e depois carrega novamente o dos posts, o que atrasa o carregamento do blog.
 
-**( [Ver testes de velocidade](/opfm/2010-02-07-rapidez-no-maximo) )**
-
 E é tudo o que o blog usa para tanta rapidez. Até já!

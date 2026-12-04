@@ -13,5 +13,3 @@ No caso do meu blogue, na barra lateral coloquei vários widgets (serviços) ext
 Neste texto referirei as principais diferenças entre as duas plataformas. Na minha opinião, a que supera é a do Sapo. Já vou explicar isso.
 
 Eu sou isento (não sou de nenhuma plataforma) e já tenho "experiência", pois uso o Blogs Sapo e já usei o Blogspot.
-
-**( [Ficou curioso? Clica aqui e saiba qual plataforma escolher!](/opfm/2012-01-17-blogger-vs-blogs-sapo-por-qual-plataforma-devemos-optar) )**

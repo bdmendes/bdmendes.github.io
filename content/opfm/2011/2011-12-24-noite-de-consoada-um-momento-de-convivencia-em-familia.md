@@ -8,7 +8,7 @@ Hoje é o dia da consoada de natal, um dia que as famílias portuguesas aproveit
 
 Bem, isso não sei. Só sei que esta noite deve ser passada em família. Tanto é que a nossa família convidou um "mar" de gente para esta ocasião, embora a maioria não possa vir; mas o que interessa é a intenção.
 
-Podemos conversar sobre inúmeras coisas, mas o que importa é a nossa convivência em família. Aliás, há uns dias publiquei neste blog um pequeno texto que referia a importância do espírito natalício, sublinhando que não importa quantos presentes temos, nem qual é o seu valor, mas apenas a intenção de nos fazer feliz de quem dá o presente. [Vê esse texto clicando aqui.](/opfm/2011-12-11-o-verdadeiro-espirito-natalicio)
+Podemos conversar sobre inúmeras coisas, mas o que importa é a nossa convivência em família. Aliás, há uns dias publiquei neste blog um pequeno texto que referia a importância do espírito natalício, sublinhando que não importa quantos presentes temos, nem qual é o seu valor, mas apenas a intenção de nos fazer feliz de quem dá o presente.
 
 É um lindo momento abrir os presentes e ver os outros a abrir e, ao olharmos para a cara feliz das pessoas, percebemos o quão importante é este momento. Imaginar a vinda do Pai Natal às nossas casas é do melhor que pode haver nesta noite. Afinal, mesmo sendo uma história, toda a alegria gerada em torno desta celebração se deve ao Pai Natal, afetando mesmo os adultos. É do Pai Natal que passou a ser costume a oferta de presentes e, como já disse, é o momento mais carismático do natal, que faz alegrar muita gente.
 

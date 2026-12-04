@@ -2,9 +2,9 @@
 title: "Publicidade enganadora!!!"
 ---
 
-Na internet há publicidade enganadora. [Veja tudo aqui.](/opfm/2010-03-16-o-perigo-da-internet "Publicidade enganadora da Internet")
+Na internet há publicidade enganadora.
 
-No post já dito referi isso na internet. Agora refiro-me à televisão.  Tem aqui alguns exemplos:
+Noutro post referi isso na internet. Agora refiro-me à televisão.  Tem aqui alguns exemplos:
 
 > Ligamos a cadeira à power box e testamos. Viram que eficaz?
 
