@@ -1,3 +1,5 @@
+@reference "./global.css";
+
 .pagefind-search[data-pf-theme="dark"] {
   --pf-background: var(--color-base-100);
   --pf-text: var(--color-base-content);
@@ -68,17 +70,11 @@
   }
 
   .pf-result-card:hover {
-    background: var(--color-hover) !important;
     box-shadow: var(--edge) !important;
-  }
-
-  .pf-result-card:hover .badge-ghost {
-    background-color: var(--color-base-300);
   }
 }
 
 .pf-result-card:has(.pf-result-link:focus-visible) {
-  background: var(--color-hover) !important;
   box-shadow: 0 0 0 2px var(--color-primary) !important;
 }
 
@@ -125,6 +121,4 @@
   white-space: normal !important;
   display: -webkit-box !important;
   -webkit-box-orient: vertical !important;
-  -webkit-line-clamp: 2 !important;
-  line-clamp: 2 !important;
 }
