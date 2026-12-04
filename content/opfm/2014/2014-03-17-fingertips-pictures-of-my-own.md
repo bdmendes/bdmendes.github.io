@@ -1,5 +1,5 @@
 ---
-title: "Fingertips - Picture of my own"
+title: "Fingertips - Pictures of my own"
 ---
 
 Nas últimas semanas tenho vindo a acompanhar a T2 da série "Morangos com Açúcar", que tem sido reemitida no BIGGS.
