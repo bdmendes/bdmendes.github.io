@@ -25,14 +25,16 @@ const date = new Date(entry.id.split("/").pop()!.slice(0, 10));
 
 <OpfmLayout title={entry.data.title}>
   <article>
-    <time datetime={date.toISOString().slice(0, 10)}>
-      {date.toLocaleDateString("pt-PT", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}
-    </time>
-    <h1>{entry.data.title}</h1>
+    <header class="post-heading">
+      <h1>{entry.data.title}</h1>
+      <time datetime={date.toISOString().slice(0, 10)}>
+        {date.toLocaleDateString("pt-PT", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}
+      </time>
+    </header>
     <Content />
   </article>
   <nav>
-    {prev ? <a href={url(prev)}>« Texto anterior</a> : <span />}
-    {next && <a href={url(next)}>Texto seguinte »</a>}
+    {prev ? <a href={url(prev)}>« Peripécia anterior</a> : <span />}
+    {next && <a href={url(next)}>Peripécia seguinte »</a>}
   </nav>
 </OpfmLayout>

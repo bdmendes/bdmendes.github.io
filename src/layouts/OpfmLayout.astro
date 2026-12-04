@@ -1,6 +1,8 @@
 ---
+import { getCollection } from "astro:content";
 import "@fontsource/comic-neue/latin-400.css";
 import "@fontsource/comic-neue/latin-700.css";
+import { extractDate } from "../lib/util";
 
 // A simplified take on the "SouGrande" SAPO Blogs template the old blog used in 2010.
 export interface Props {
@@ -8,6 +10,8 @@ export interface Props {
 }
 
 const { title } = Astro.props;
+const posts = await getCollection("opfm");
+const years = [...new Set(posts.map((post) => extractDate(post.id).getFullYear()))].sort((a, b) => b - a);
 ---
 
 <!doctype html>
@@ -16,16 +20,27 @@ const { title } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="robots" content="noindex" />
-    <meta name="theme-color" content="#4d7829" />
+    <meta name="theme-color" content="#618632" />
     <link rel="icon" href="/favicons/opfm.png" type="image/png" />
     <title>{title} | Olhar profundo, factos do mundo | Bruno Mendes</title>
   </head>
   <body class="pagefind-exclude">
-    <header>
-      <a href="/opfm">Olhar profundo, factos do mundo</a>
-      <p>Snapshot do meu blogue em criança, escrito entre os 8 e os 13 anos. Cortesia do <a href="http://arquivo.pt">Arquivo.pt</a></p>
+    <header class="masthead">
+      <img src="/assets/opfm-header.jpg" alt="" width="800" height="254" />
+      <div class="masthead-copy">
+        <a class="masthead-title" href="/opfm">Olhar profundo, factos do mundo</a>
+        <p>Snapshot do meu blogue em criança, escrito entre os 8 e os 13 anos. Cortesia do <a href="https://arquivo.pt">Arquivo.pt</a></p>
+      </div>
     </header>
-    <main><slot /></main>
+    <div class="archive-layout">
+      <nav class="archive-years" aria-labelledby="archive-years-title">
+        <h2 id="archive-years-title">Peripécias antiquadas</h2>
+        <ul>
+          {years.map((year) => <li><a href={`/opfm#ano-${year}`}>{year}</a></li>)}
+        </ul>
+      </nav>
+      <main><slot /></main>
+    </div>
     <footer><a id="opfm-return" href="/">Voltar ao presente</a></footer>
   </body>
 </html>
@@ -51,16 +66,11 @@ const { title } = Astro.props;
 
   body {
     margin: 0 auto;
-    max-width: 40rem;
-    padding: 0 1.25rem;
-    background: #4d7829;
+    max-width: 60rem;
+    padding: 0 clamp(0.75rem, 3vw, 1.25rem);
+    background: #618632;
     color: #fff;
     font: 18px/1.7 "Comic Neue", cursive;
-  }
-
-  header > p > a {
-    font-size: inherit;
-    font-style: italic;
   }
 
   a {
@@ -68,23 +78,81 @@ const { title } = Astro.props;
     text-underline-offset: 3px;
   }
 
-  header {
-    margin: 2rem 0 2.5rem;
-    padding: 1rem 1.25rem;
+  .masthead {
+    position: relative;
+    min-height: clamp(11rem, 28vw, 15.875rem);
+    margin: 1rem 0;
+    overflow: hidden;
     border-radius: 0.5rem;
-    background: rgb(89 197 236 / 35%);
+    background: #b7e7f2;
+    color: #173c59;
   }
 
-  header a {
-    font-size: 1.75rem;
+  .masthead img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .masthead-copy {
+    position: relative;
+    padding: 0.75rem 1rem;
+    background: rgb(206 242 250 / 75%);
+    text-align: center;
+  }
+
+  .masthead-title {
+    display: block;
+    font-size: clamp(1.6rem, 4vw, 2.25rem);
     font-weight: 700;
     line-height: 1.2;
     text-decoration: none;
   }
 
-  header p {
-    margin: 0.25rem 0 0;
-    opacity: 0.8;
+  .masthead-copy p {
+    margin: 0.4rem 0 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  .archive-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 10rem) minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+  }
+
+  .archive-years {
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    background: #c5db9f;
+    color: #173c59;
+  }
+
+  .archive-years h2 {
+    margin: 0;
+    color: inherit;
+    font-size: 1.1rem;
+  }
+
+  .archive-years ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+    margin: 0.5rem 0 0;
+  }
+
+  .archive-years li {
+    margin: 0;
+  }
+
+  main {
+    padding: clamp(0.75rem, 3vw, 1.5rem);
+    border-radius: 0.5rem;
+    background: #3e6021;
+    overflow-wrap: anywhere;
   }
 
   h1,
@@ -102,6 +170,29 @@ const { title } = Astro.props;
     font-size: 1.25rem;
   }
 
+  .post-heading,
+  main > section > h2 {
+    padding: 0.35rem 0.65rem;
+    border-radius: 0.25rem;
+    background: #2b4718;
+  }
+
+  .post-heading {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 0.8rem;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  .post-heading h1 {
+    margin: 0;
+  }
+
+  .post-heading + p:has(> img:only-child) {
+    margin-top: 0.5rem;
+  }
+
   time {
     display: block;
     color: #f7fa45;
@@ -117,23 +208,42 @@ const { title } = Astro.props;
     margin-bottom: 0.75rem;
   }
 
+  main > section > ul > li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+  }
+
+  main > section > ul time {
+    flex: none;
+  }
+
   img {
     max-width: 100%;
     height: auto;
     border-radius: 0.25rem;
   }
 
-  nav,
+  main nav,
   footer {
     display: flex;
     gap: 1.5rem;
     justify-content: space-between;
-    margin: 3rem 0;
+    margin: 1.5rem 0 0;
     font-size: 0.95rem;
   }
 
   footer {
+    margin: 1rem 0;
+    padding: 0.6rem 1rem;
     justify-content: center;
-    opacity: 0.8;
+    border-radius: 0.5rem;
+    background: #3e6021;
+  }
+
+  @media (max-width: 40rem) {
+    .archive-layout {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 </style>
