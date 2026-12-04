@@ -33,7 +33,7 @@ const yearLinkBase = ["/opfm", "/opfm/"].includes(Astro.url.pathname) ? "" : "/o
         <p>Snapshot do meu blogue em criança, escrito entre os 8 e os 13 anos. Cortesia do <a href="https://arquivo.pt">Arquivo.pt</a></p>
       </div>
     </header>
-    <div class="archive-layout">
+    <div id="anos" class="archive-layout">
       <nav class="archive-years" aria-labelledby="archive-years-title">
         <h2 id="archive-years-title">Peripécias antiquadas</h2>
         <ul>
@@ -177,6 +177,7 @@ const yearLinkBase = ["/opfm", "/opfm/"].includes(Astro.url.pathname) ? "" : "/o
     font-size: 1.25rem;
   }
 
+  #anos,
   main > section[id] {
     scroll-margin-top: 3rem;
   }
@@ -186,6 +187,10 @@ const yearLinkBase = ["/opfm", "/opfm/"].includes(Astro.url.pathname) ? "" : "/o
     padding: 0.35rem 0.65rem;
     border-radius: 0.25rem;
     background: #2b4718;
+  }
+
+  main > section > h2 > a {
+    text-decoration: none;
   }
 
   .post-heading {

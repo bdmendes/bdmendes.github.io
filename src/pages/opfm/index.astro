@@ -12,7 +12,7 @@ const slug = (id: string) => id.split("/").pop()!;
   {
     [...years].map(([year, entries]) => (
       <section id={`ano-${year}`}>
-        <h2>{year}</h2>
+        <h2><a href="#anos" aria-label={`${year}, voltar ao índice de anos`}>{year}</a></h2>
         <ul>
           {entries.map((p) => (
             <li>
