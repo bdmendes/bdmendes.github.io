@@ -12,6 +12,7 @@ export interface Props {
 const { title } = Astro.props;
 const posts = await getCollection("opfm");
 const years = [...new Set(posts.map((post) => extractDate(post.id).getFullYear()))].sort((a, b) => b - a);
+const yearLinkBase = ["/opfm", "/opfm/"].includes(Astro.url.pathname) ? "" : "/opfm";
 ---
 
 <!doctype html>
@@ -36,7 +37,7 @@ const years = [...new Set(posts.map((post) => extractDate(post.id).getFullYear()
       <nav class="archive-years" aria-labelledby="archive-years-title">
         <h2 id="archive-years-title">Peripécias antiquadas</h2>
         <ul>
-          {years.map((year) => <li><a href={`/opfm#ano-${year}`}>{year}</a></li>)}
+          {years.map((year) => <li><a href={`${yearLinkBase}#ano-${year}`}>{year}</a></li>)}
         </ul>
       </nav>
       <main><slot /></main>
@@ -125,7 +126,7 @@ const years = [...new Set(posts.map((post) => extractDate(post.id).getFullYear()
 
   .archive-layout {
     display: grid;
-    grid-template-columns: minmax(0, 10rem) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
     align-items: start;
   }
@@ -174,6 +175,10 @@ const years = [...new Set(posts.map((post) => extractDate(post.id).getFullYear()
 
   h2 {
     font-size: 1.25rem;
+  }
+
+  main > section[id] {
+    scroll-margin-top: 3rem;
   }
 
   .post-heading,
@@ -247,9 +252,14 @@ const years = [...new Set(posts.map((post) => extractDate(post.id).getFullYear()
     background: #3e6021;
   }
 
-  @media (max-width: 40rem) {
+  @media (width > 40rem) {
     .archive-layout {
-      grid-template-columns: minmax(0, 1fr);
+      grid-template-columns: minmax(0, 10rem) minmax(0, 1fr);
+    }
+
+    .archive-years {
+      position: sticky;
+      top: 0.75rem;
     }
   }
 </style>
