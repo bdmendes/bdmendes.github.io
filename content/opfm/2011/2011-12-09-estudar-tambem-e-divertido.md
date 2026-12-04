@@ -12,15 +12,11 @@ Mínimo: 2 jogadores e um líder
 
 PREPARAÇÃO
 
-1º - Cortar alguns papelinhos pequeninos;
-
-2º - Escrever perguntas em metade dos papéis e numerá-los;
-
-3º - Na outra metade dos papéis escrever as respostas com o respetivo número;
-
-4º - Com mais papelinhos, escrever o que os jogadores ganham (ou perdem) ao responder 6 vezes seguidas corretamente;
-
-5º - Arranjar um papel para cada jogador, de forma a poder apontar os resultados.
+1. Cortar alguns papelinhos pequeninos;
+2. Escrever perguntas em metade dos papéis e numerá-los;
+3. Na outra metade dos papéis escrever as respostas com o respetivo número;
+4. Com mais papelinhos, escrever o que os jogadores ganham (ou perdem) ao responder 6 vezes seguidas corretamente;
+5. Arranjar um papel para cada jogador, de forma a poder apontar os resultados.
 
 COMO JOGAR
 

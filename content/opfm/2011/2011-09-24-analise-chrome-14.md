@@ -13,9 +13,7 @@ O Google Chrome é um navegador com interface simples, barra de pesquisa e ender
 FUNCIONALIDADES
 
 - Speed dial avançado: uma página de abertura de separadores totalmente personalizável.
-
-- Motor Java Script avançado: através deste e de outros métodos, o google chrome é o navegador mais rápido da atualidade.
-
+- Motor Java Script avançado: através deste e de outros métodos, o Google Chrome é o navegador mais rápido da atualidade.
 - Ajustar e Arrastar no Windows XP e Vista.
 
 ![](./2011-09-24-analise-chrome-14-2.jpg)

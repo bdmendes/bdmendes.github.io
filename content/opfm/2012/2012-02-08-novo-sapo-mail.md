@@ -7,23 +7,15 @@ title: "Novo Sapo Mail"
 As novidades do novo Sapo Mail constam do seguinte:
 
 - Pré-visualização vertical, adicionalmente à visualização de  mensagens organizadas na horizontal há uma nova, a vertical;
-
 - Nova área  de aplicações, onde aparecem as funcionalidades integradas no Webmail como lista de contactos, limpeza de mail, chat e outras que venham a ser desenvolvidas;
 - Integração do Messenger com novo design;
 - Temas à escolha;
-
 - Pesquisa avançada de mensagens;
-
 - Integração com a Pesquisa Web do SAPO;
-
 - Possibilidade de criar uma assinatura HTML;
-
 - Nova funcionalidade que permite o filtro de mensagens por lidas, não lidas, sinalizadas, não sinalizadas ou com anexos;
-
 - Nova funcionalidade que permite o encaminhamento de várias mensagens numa só;
-
 - Funcionalidade de calendários melhorada, com integração do novo serviço o SAPO Calendários;
-
 - Adoção do novo acordo ortográfico.
 
 Portanto, se quiserem mudar para o Sapo Mail, [cliquem aqui.](https://arquivo.pt/wayback/20131224044710/https://registo.mail.sapo.pt/ "Criar um Email Sapo")
