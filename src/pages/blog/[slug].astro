@@ -13,7 +13,7 @@ export async function getStaticPaths() {
     props: {
       entry,
       prev: link(postEntries[i - 1]),
-      next: link(postEntries[i + 1]) ?? { title: "Olhar profundo, factos do mundo", url: "/opfm", egg: true },
+      next: link(postEntries[i + 1]),
     },
   }));
 }
