@@ -1,7 +1,7 @@
 ---
 title: Invited Assistant Lecturer
 location: FEUP
-from: 2025
+from: "2025-02"
 type: experience
 ---
 

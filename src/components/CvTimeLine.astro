@@ -9,8 +9,7 @@ interface Props {
 const { entries } = Astro.props;
 const { location, type } = entries[0].data;
 const current = type === "experience" && entries.some(({ data }) => data.to === undefined);
-const formatDate = (date: number | string) =>
-  typeof date === "number" ? date.toString() : dayjs(date).format("MMM YYYY");
+const formatDate = (date: string) => dayjs(date).format("MMM YYYY");
 ---
 
 <li class:list={[
@@ -27,8 +26,8 @@ const formatDate = (date: number | string) =>
           <div class="flex flex-wrap items-baseline justify-between gap-x-4">
             <p class="leading-6 font-medium">{title}</p>
             <p class="font-sans text-xs leading-5 tabular-nums text-muted whitespace-nowrap">
-              <time datetime={from.toString()}>{formatDate(from)}</time>
-              {to === undefined ? " – Present" : to !== from && <> – <time datetime={to.toString()}>{formatDate(to)}</time></>}
+              <time datetime={from}>{formatDate(from)}</time>
+              {to === undefined ? " – Present" : to !== from && <> – <time datetime={to}>{formatDate(to)}</time></>}
               {grade && ` · ${grade}`}
             </p>
           </div>

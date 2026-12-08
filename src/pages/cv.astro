@@ -7,8 +7,8 @@ import { getCollection } from "astro:content";
 
 const entries = (await getCollection("cv")).toSorted(
   (a, b) =>
-    (b.data.to?.toString() ?? "9999").localeCompare(a.data.to?.toString() ?? "9999") ||
-    b.data.from.toString().localeCompare(a.data.from.toString()),
+    (b.data.to ?? "9999").localeCompare(a.data.to ?? "9999") ||
+    b.data.from.localeCompare(a.data.from),
 );
 const description = entries.filter((e) => e.data.type === "description")[0];
 const groupByLocation = (type: "experience" | "education") =>

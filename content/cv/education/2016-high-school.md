@@ -2,8 +2,8 @@
 title: Sciences and Technologies
 grade: 19/20
 location: Secundária de Felgueiras
-from: 2016
-to: 2019
+from: "2016-09"
+to: "2019-06"
 type: education
 ---
 

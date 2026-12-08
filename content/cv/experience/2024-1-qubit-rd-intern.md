@@ -1,8 +1,8 @@
 ---
 title: R&D Intern
 location: Quorum Born IT
-from: 2024
-to: 2024
+from: "2024-01"
+to: "2024-06"
 type: experience
 ---
 

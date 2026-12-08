@@ -1,8 +1,8 @@
 ---
 title: Class Assistant
 location: FEUP
-from: 2022
-to: 2024
+from: "2022-02"
+to: "2024-06"
 type: experience
 ---
 

@@ -81,7 +81,7 @@ const chessGamesCollection = defineCollection({
     }),
 });
 
-const cvDate = z.union([z.number(), z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/)]);
+const cvDate = z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/);
 const cvCollection = defineCollection({
   loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./content/cv" }),
   schema: () =>

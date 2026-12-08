@@ -1,8 +1,8 @@
 ---
 title: Software Engineering Intern
 location: Synopsys
-from: 2023
-to: 2023
+from: "2023-07"
+to: "2023-08"
 type: experience
 ---
 
