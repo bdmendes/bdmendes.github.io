@@ -18,10 +18,10 @@ const groupByLocation = (type: "experience" | "education") =>
 <BaseLayout title="Curriculum Vitae" navBarActiveItemID="cv" currentPage={1}>
   <header class="cv-header flex flex-wrap items-center gap-x-12 gap-y-1">
     <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Bruno Mendes</h1>
-    <div class="ml-auto pt-0.5 min-w-0 text-right">
+    <div class="grid min-w-0 grow basis-full pt-0.5 md:basis-auto md:justify-items-end md:text-right print:basis-auto print:justify-items-end print:text-right">
       <p class="text-lg md:text-xl font-medium mb-1">{description.data.title}</p>
       <a
-        class="ml-auto flex w-fit items-center gap-1.5 font-sans text-xs text-muted transition-colors hover:text-primary"
+        class="flex w-fit items-center gap-1.5 font-sans text-xs text-muted transition-colors hover:text-primary"
         href={SOCIALS.LinkedIn.url}
         target="_blank"
       >
