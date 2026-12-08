@@ -331,3 +331,22 @@ body {
     @apply cursor-pointer;
   }
 }
+
+.egg {
+  --egg: rgb(134, 172, 88);
+  align-self: center;
+  font-family: "Comic Neue", cursive;
+  rotate: -1deg;
+}
+
+:global([data-theme="paper"]) .egg {
+  --egg: #4a6b1f;
+}
+
+.egg::before {
+  background: color-mix(in oklab, var(--egg) 6%, transparent);
+}
+
+.egg .font-bold {
+  color: var(--egg);
+}
