@@ -3,89 +3,48 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 import TimeLineElement from "@components/CvTimeLine.astro";
 import { SOCIALS } from "src/config";
 import { Icon } from "astro-icon/components";
-import LargeTitle from "@components/LargeTitle.astro";
 import { getCollection } from "astro:content";
 
-const currentYear = new Date().getFullYear();
-const entries = (await getCollection("cv"))
-  .toSorted((a, b) => (a.data.to ?? currentYear) - (b.data.to ?? currentYear))
-  .toReversed();
+const entries = (await getCollection("cv")).toSorted(
+  (a, b) =>
+    (b.data.to?.toString() ?? "9999").localeCompare(a.data.to?.toString() ?? "9999") ||
+    b.data.from.toString().localeCompare(a.data.from.toString()),
+);
 const description = entries.filter((e) => e.data.type === "description")[0];
-const educationEntries = entries.filter((e) => e.data.type === "education");
-const experienceEntries = entries.filter((e) => e.data.type === "experience");
-const miscellaneousEntries = entries.filter((e) => e.data.type === "misc");
+const groupByLocation = (type: "experience" | "education") =>
+  Map.groupBy(entries.filter((e) => e.data.type === type), (e) => e.data.location).values();
 ---
 
 <BaseLayout title="Curriculum Vitae" navBarActiveItemID="cv" currentPage={1}>
-  <div>
-    <div class="text-4xl md:text-5xl w-full font-bold mb-1">
-      Bruno Mendes
-    </div>
-    <div class="text-xl md:text-2xl w-full mb-2">{description.data.title}</div>
-
-    <a
-      class="flex items-center w-fit mb-2 text-muted hover:text-primary transition-colors"
-      href={SOCIALS.LinkedIn.url}
-      target="_blank"
-    >
-      <Icon
-        size="20"
-        name={SOCIALS.LinkedIn.icon}
-        class:list={["no-print mr-1"]}
-      />
-      <span class="text-sm">
+  <header class="flex flex-wrap items-center gap-x-12 gap-y-1">
+    <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Bruno Mendes</h1>
+    <div class="ml-auto pt-0.5 min-w-0 text-right">
+      <p class="text-lg md:text-xl font-medium mb-1">{description.data.title}</p>
+      <a
+        class="ml-auto flex w-fit items-center gap-1.5 font-sans text-xs text-muted transition-colors hover:text-primary"
+        href={SOCIALS.LinkedIn.url}
+        target="_blank"
+      >
+        <Icon size="16" name={SOCIALS.LinkedIn.icon} class="no-print" />
         {SOCIALS.LinkedIn.url.replace("https://www.", "")}
-      </span>
-    </a>
-  </div>
+      </a>
+    </div>
+    <p class="mt-3 basis-full leading-relaxed text-muted">{description.body}</p>
+  </header>
 
-  <div class="text-justify mb-4">
-    {description.body}
-  </div>
+  <h2 class="mt-3 text-2xl font-semibold tracking-tight">Experience</h2>
 
-  <LargeTitle title="Experience" />
-
-  <div class="time-line-container mt-2">
+  <ol role="list" class="mb-1">
     {
-      experienceEntries.map((entry) => (
-        <TimeLineElement
-          title={entry.data.title}
-          location={entry.data.location}
-          from={entry.data.from.toString()}
-          to={entry.data.to?.toString()}
-          body={entry.body ?? ""}
-        />
-      ))
+      Array.from(groupByLocation("experience"), (roles) => <TimeLineElement entries={roles} />)
     }
-  </div>
+  </ol>
 
-  <LargeTitle title="Education" />
+  <h2 class="mt-3 text-2xl font-semibold tracking-tight">Education</h2>
 
-  <div class="time-line-container mt-2">
+  <ol role="list" class="mb-1">
     {
-      educationEntries.map((entry) => (
-        <TimeLineElement
-          title={entry.data.title}
-          location={entry.data.location}
-          from={entry.data.from.toString()}
-          to={entry.data.to?.toString()}
-          grade={entry.data.grade}
-          body={entry.body ?? ""}
-        />
-      ))
+      Array.from(groupByLocation("education"), (degrees) => <TimeLineElement entries={degrees} />)
     }
-  </div>
-
-  <LargeTitle title="Miscellaneous" />
-
-  <ul class="list-disc ml-4 mb-4 grid gap-4 text-justify mt-2">
-    {
-      miscellaneousEntries.map((entry) => (
-        <li>
-          <span class="font-bold">{entry.data.title}.</span>
-          {entry.body}
-        </li>
-      ))
-    }
-  </ul>
+  </ol>
 </BaseLayout>

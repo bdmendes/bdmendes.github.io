@@ -6,3 +6,5 @@ from: 2016
 to: 2019
 type: education
 ---
+
+High school path on linguistics, philosophy, mathematics, physics, chemistry and biology.
