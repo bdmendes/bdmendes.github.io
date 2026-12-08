@@ -161,12 +161,13 @@ html[data-theme="shadow"] .astro-code span {
 }
 
 @media print {
-  html {
-    font-size: 87.5%;
-  }
-
   main {
     @apply px-9! pt-9! pb-0!;
+
+    &:has(.cv-header) {
+      @apply p-8!;
+      zoom: 0.8;
+    }
   }
 
   .no-print,
