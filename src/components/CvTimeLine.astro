@@ -18,7 +18,7 @@ const formatDate = (date: string) => dayjs(date).format("MMM YYYY");
   "after:absolute after:left-0 after:top-2 after:size-2 after:rounded-full after:border",
   current ? "after:border-primary after:bg-primary" : "after:border-subtle after:bg-base-100",
 ]}>
-  <p class="text-lg leading-6 font-semibold tracking-tigh mb-2.5">{location}</p>
+  <p class="text-lg leading-6 font-semibold tracking-tigh mb-2">{location}</p>
   <ul role="list" class="mt-1 grid gap-2.5">
     {
       entries.map(({ data: { title, from, to, grade }, body }) => (
