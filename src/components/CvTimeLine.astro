@@ -18,13 +18,13 @@ const formatDate = (date: string) => dayjs(date).format("MMM YYYY");
   "after:absolute after:left-0 after:top-2.5 after:size-2 after:rounded-full after:border",
   current ? "after:border-primary after:bg-primary" : "after:border-subtle after:bg-base-100",
 ]}>
-  <p class="text-lg leading-7 font-semibold tracking-tight">{location}</p>
-  <ul role="list" class="mt-1 grid gap-2">
+  <p class="text-lg leading-6 font-semibold tracking-tigh mb-2">{location}</p>
+  <ul role="list" class="mt-1 grid gap-2.5">
     {
       entries.map(({ data: { title, from, to, grade }, body }) => (
         <li class="print:break-inside-avoid">
-          <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-            <p class="leading-6 font-medium">{title}</p>
+          <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+            <p class="leading-5 font-medium">{title}</p>
             <p class="font-sans text-xs leading-5 tabular-nums text-muted whitespace-nowrap">
               <time datetime={from}>{formatDate(from)}</time>
               {to === undefined ? " – Present" : to !== from && <> – <time datetime={to}>{formatDate(to)}</time></>}
