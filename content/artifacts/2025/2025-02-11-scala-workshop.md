@@ -520,7 +520,7 @@ What's the advantage of using the `forall` method versus e.g.
 ### `search`
 
 ```scala
-def search(board: Board, put: Piece, many: Int): List[Board] = {
+def search(board: Board, put: Piece, many: Int): List[Board] =
   val possiblePositions = (0 until board.size) // Cache squares.
     .flatMap { y => (0 until board.size).map(x => FromTopLeftPosition(x, y)) }
 
