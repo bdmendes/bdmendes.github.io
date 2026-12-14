@@ -1,5 +1,5 @@
 ---
-tournament: CN Equipas 3ªD 2018
+tournament: CN Equipas 3ªD 17/18
 result: 0-1
 white: Francisco Duarte
 blackElo: 1392

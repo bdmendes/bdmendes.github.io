@@ -2,7 +2,7 @@
 white: Sandro Batista
 whiteElo: 1775
 blackElo: 1737
-tournament: CN Equipas 3ªD 2025
+tournament: CN Equipas 3ªD 24/25
 round: 2
 board: 2
 result: 1-0

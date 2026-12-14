@@ -1,6 +1,6 @@
 ---
 result: 1/2-1/2
-tournament: CN Jovens S20 2021
+tournament: CN Jovens S20 21/22
 black: André Pimparel
 blackElo: 1527
 whiteElo: 1513

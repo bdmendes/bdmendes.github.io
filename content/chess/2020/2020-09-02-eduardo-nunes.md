@@ -1,6 +1,6 @@
 ---
 result: 1-0
-tournament: CN Jovens S20 2020
+tournament: CN Jovens S20 19/20
 white: Eduardo Nunes
 whiteElo: 1562
 blackElo: 1440

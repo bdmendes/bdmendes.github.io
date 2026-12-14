@@ -1,5 +1,5 @@
 ---
-tournament: CN Equipas 3ªD 2018
+tournament: CN Equipas 3ªD 17/18
 result: 1-0
 black: José Soares
 whiteElo: 1386

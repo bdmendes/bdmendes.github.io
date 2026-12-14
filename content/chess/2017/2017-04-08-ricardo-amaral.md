@@ -1,6 +1,6 @@
 ---
 result: 0-1
-tournament: CN Jovens S16 2017
+tournament: CN Jovens S16 16/17
 white: Ricardo Amaral
 blackElo: 1345
 round: 2

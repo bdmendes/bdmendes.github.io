@@ -2,7 +2,7 @@
 black: Inês Silva
 blackElo: 1776
 whiteElo: 1423
-tournament: CN Jovens S18 2019
+tournament: CN Jovens S18 18/19
 result: 0-1
 board: 6
 round: 5

@@ -1,6 +1,6 @@
 ---
 white: Mark Orlov
-tournament: CD Equipas AXP 2021
+tournament: CD Equipas AXP 20/21
 result: 0-1
 blackElo: 1471
 whiteElo: 1315

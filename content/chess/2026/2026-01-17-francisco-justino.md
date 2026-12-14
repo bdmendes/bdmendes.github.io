@@ -2,7 +2,7 @@
 black: Francisco Justino
 blackElo: 1710
 whiteElo: 1732
-tournament: CN Equipas 3ªD 2026
+tournament: CN Equipas 3ªD 25/26
 result: 0-1
 board: 2
 round: 2

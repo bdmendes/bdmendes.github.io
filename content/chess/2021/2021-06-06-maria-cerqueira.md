@@ -1,7 +1,7 @@
 ---
 blackElo: 1471
 white: Maria Cerqueira
-tournament: CD Jovens AXP S20 2021
+tournament: CD Jovens AXP S20 20/21
 result: 0-1
 whiteElo: 1217
 round: 3

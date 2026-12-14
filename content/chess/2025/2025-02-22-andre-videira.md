@@ -2,7 +2,7 @@
 black: André Videira
 blackElo: 1587
 whiteElo: 1737
-tournament: CN Equipas 3ªD 2025
+tournament: CN Equipas 3ªD 24/25
 round: 3
 board: 2
 result: 1-0

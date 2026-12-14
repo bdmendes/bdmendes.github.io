@@ -1,5 +1,5 @@
 ---
-tournament: CN Equipas 3ªD 2017
+tournament: CN Equipas 3ªD 16/17
 result: 1-0
 white: Maria Oliveira
 blackElo: 1350

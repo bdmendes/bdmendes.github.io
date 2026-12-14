@@ -2,7 +2,7 @@
 white: Marcelo Carreira
 whiteElo: 1380
 blackElo: 1652
-tournament: CN Jovens S18 2018
+tournament: CN Jovens S18 17/18
 round: 5
 board: 7
 result: 0-1

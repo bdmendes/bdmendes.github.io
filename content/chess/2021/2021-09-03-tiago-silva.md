@@ -1,6 +1,6 @@
 ---
 result: 0-1
-tournament: CN Jovens S20 2021
+tournament: CN Jovens S20 21/22
 black: Tiago Silva
 whiteElo: 1513
 blackElo: 1810

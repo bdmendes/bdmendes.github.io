@@ -2,7 +2,7 @@
 black: Tiago Machado
 whiteElo: 1423
 blackElo: 1527
-tournament: CN Jovens S18 2019
+tournament: CN Jovens S18 18/19
 result: 1/2-1/2
 board: 7
 round: 7

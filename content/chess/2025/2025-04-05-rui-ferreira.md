@@ -3,7 +3,7 @@ whiteElo: 1737
 blackElo: 1917
 black: Rui Ferreira
 result: 0-1
-tournament: CN Equipas 3ªD 2025
+tournament: CN Equipas 3ªD 24/25
 board: 2
 round: 5
 ---

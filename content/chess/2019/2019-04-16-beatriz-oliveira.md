@@ -2,7 +2,7 @@
 white: Beatriz Oliveira
 whiteElo: 1363
 blackElo: 1423
-tournament: CN Jovens S18 2019
+tournament: CN Jovens S18 18/19
 result: 0-1
 board: 8
 round: 6

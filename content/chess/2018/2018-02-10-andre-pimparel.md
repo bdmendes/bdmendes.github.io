@@ -1,6 +1,6 @@
 ---
 result: 1/2-1/2
-tournament: CD Jovens AXDB S18 2018
+tournament: CD Jovens AXDB S18 17/18
 board: 2
 round: 1
 whiteElo: 1386

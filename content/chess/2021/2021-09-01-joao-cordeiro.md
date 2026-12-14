@@ -1,6 +1,6 @@
 ---
 result: 1-0
-tournament: CN Jovens S20 2021
+tournament: CN Jovens S20 21/22
 white: João Cordeiro
 whiteElo: 2017
 blackElo: 1513

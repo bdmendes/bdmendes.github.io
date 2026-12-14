@@ -1,6 +1,6 @@
 ---
 result: 1-0
-tournament: CN Jovens S16 2017
+tournament: CN Jovens S16 16/17
 black: Eduardo Nunes
 whiteElo: 1345
 blackElo: 1475

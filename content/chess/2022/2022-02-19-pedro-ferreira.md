@@ -1,5 +1,5 @@
 ---
-tournament: CN Equipas 3ªD 2022
+tournament: CN Equipas 3ªD 21/22
 result: 1-0
 black: Pedro Ferreira
 blackElo: 1119

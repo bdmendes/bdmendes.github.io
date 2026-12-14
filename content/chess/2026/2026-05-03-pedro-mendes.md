@@ -2,7 +2,7 @@
 black: Pedro Mendes
 blackElo: 1943
 whiteElo: 1723
-tournament: Taça AXP 2026
+tournament: Taça AXP 25/26
 round: 3
 board: 3
 result: 0-1

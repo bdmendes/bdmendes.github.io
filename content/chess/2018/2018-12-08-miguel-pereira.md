@@ -3,7 +3,7 @@ white: Miguel Pereira
 blackElo: 1379
 whiteElo: 1926
 result: 1/2-1/2
-tournament: Taça Augusta Con 2018
+tournament: Taça Augusta Con 18/19
 board: 2
 round: 2
 ---

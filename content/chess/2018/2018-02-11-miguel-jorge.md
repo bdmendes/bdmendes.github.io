@@ -1,7 +1,7 @@
 ---
 black: Miguel Jorge
 whiteElo: 1386
-tournament: CD Jovens AXDB S18 2018
+tournament: CD Jovens AXDB S18 17/18
 result: 1-0
 board: 3
 round: 4

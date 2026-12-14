@@ -1,6 +1,6 @@
 ---
 result: 0-1
-tournament: Taça AXP 2022
+tournament: Taça AXP 21/22
 white: Silvino Almeida
 blackElo: 1571
 round: 1

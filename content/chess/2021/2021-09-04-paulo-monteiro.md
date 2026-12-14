@@ -1,6 +1,6 @@
 ---
 result: 1-0
-tournament: CN Jovens S20 2021
+tournament: CN Jovens S20 21/22
 white: Paulo Monteiro
 blackElo: 1513
 whiteElo: 1985

@@ -1,7 +1,7 @@
 ---
 white: Tiago Silva
 blackElo: 1386
-tournament: CD Jovens AXDB S18 2018
+tournament: CD Jovens AXDB S18 17/18
 round: 5
 board: 2
 result: 0-1

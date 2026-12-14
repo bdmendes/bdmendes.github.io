@@ -2,7 +2,7 @@
 white: Carlos Andrade
 whiteElo: 1940
 blackElo: 1732
-tournament: CN Equipas 3ªD 2026
+tournament: CN Equipas 3ªD 25/26
 result: 1-0
 board: 3
 round: 1

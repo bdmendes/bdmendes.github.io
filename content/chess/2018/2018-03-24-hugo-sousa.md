@@ -2,7 +2,7 @@
 white: Hugo Sousa
 blackElo: 1380
 whiteElo: 1916
-tournament: CN Jovens S18 2018
+tournament: CN Jovens S18 17/18
 round: 1
 board: 5
 result: 1-0

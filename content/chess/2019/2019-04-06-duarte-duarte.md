@@ -2,7 +2,7 @@
 white: Duarte Duarte
 whiteElo: 1885
 blackElo: 1405
-tournament: CN Equipas 3ªD 2019
+tournament: CN Equipas 3ªD 18/19
 result: 1-0
 board: 3
 round: 4

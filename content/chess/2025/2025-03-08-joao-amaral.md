@@ -3,7 +3,7 @@ black: João Amaral
 whiteElo: 1737
 blackElo: 1913
 result: 1/2-1/2
-tournament: Taça AXP 2025
+tournament: Taça AXP 24/25
 round: 3
 board: 1
 ---

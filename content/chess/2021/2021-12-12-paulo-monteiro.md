@@ -1,6 +1,6 @@
 ---
 result: 1-0
-tournament: Taça AXP 2022
+tournament: Taça AXP 21/22
 white: Paulo Monteiro
 blackElo: 1571
 whiteElo: 2030

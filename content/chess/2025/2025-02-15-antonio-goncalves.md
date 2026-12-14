@@ -2,7 +2,7 @@
 black: António Gonçalves
 blackElo: 1675
 whiteElo: 1729
-tournament: Taça AXP 2025
+tournament: Taça AXP 24/25
 result: 1-0
 board: 1
 round: 2

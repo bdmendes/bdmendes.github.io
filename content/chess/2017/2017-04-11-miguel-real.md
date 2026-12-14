@@ -1,6 +1,6 @@
 ---
 result: 1-0
-tournament: CN Jovens S16 2017
+tournament: CN Jovens S16 16/17
 black: Miguel Real
 whiteElo: 1345
 round: 5

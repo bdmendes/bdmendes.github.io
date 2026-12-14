@@ -1,6 +1,6 @@
 ---
 white: Pedro Fonseca
-tournament: CN Amador S1600 2018
+tournament: CN Amador S1600 18/19
 result: 1-0
 board: 5
 round: 3

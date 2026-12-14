@@ -3,7 +3,7 @@ black: Pedro Silva
 whiteElo: 1379
 blackElo: 1861
 result: 0-1
-tournament: Taça Augusta Con 2018
+tournament: Taça Augusta Con 18/19
 board: 1
 round: 5
 ---

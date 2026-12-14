@@ -3,7 +3,7 @@ white: Marta Almeida
 whiteElo: 1824
 blackElo: 1733
 result: 1/2-1/2
-tournament: CN Equipas 3ªD 2025
+tournament: CN Equipas 3ªD 24/25
 board: 2
 round: 6
 ---

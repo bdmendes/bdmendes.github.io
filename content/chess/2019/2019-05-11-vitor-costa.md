@@ -3,7 +3,7 @@ black: Vítor Costa
 blackElo: 1648
 whiteElo: 1405
 result: 0-1
-tournament: CN Equipas 3ªD 2019
+tournament: CN Equipas 3ªD 18/19
 board: 3
 round: 5
 ---

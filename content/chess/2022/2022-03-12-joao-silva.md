@@ -1,5 +1,5 @@
 ---
-tournament: CN Equipas 3ªD 2022
+tournament: CN Equipas 3ªD 21/22
 result: 0-1
 white: João Silva
 blackElo: 1569

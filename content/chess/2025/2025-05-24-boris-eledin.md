@@ -2,7 +2,7 @@
 black: Boris Eledin
 whiteElo: 1733
 blackElo: 0
-tournament: CN Equipas 3ªD 2025
+tournament: CN Equipas 3ªD 24/25
 board: 2
 round: 7
 result: 1-0

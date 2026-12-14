@@ -2,7 +2,7 @@
 black: Rita Jorge
 whiteElo: 1380
 blackElo: 1960
-tournament: CN Jovens S18 2018
+tournament: CN Jovens S18 17/18
 round: 6
 board: 4
 result: 0-1

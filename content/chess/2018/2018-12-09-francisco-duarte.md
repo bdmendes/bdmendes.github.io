@@ -3,7 +3,7 @@ white: Francisco Duarte
 blackElo: 1379
 whiteElo: 1239
 result: 0-1
-tournament: Taça Augusta Con 2018
+tournament: Taça Augusta Con 18/19
 board: 2
 round: 4
 ---

@@ -2,7 +2,7 @@
 black: Ricardo Andrade
 blackElo: 1720
 whiteElo: 1405
-tournament: CN Equipas 3ªD 2019
+tournament: CN Equipas 3ªD 18/19
 board: 3
 round: 6
 result: 0-1

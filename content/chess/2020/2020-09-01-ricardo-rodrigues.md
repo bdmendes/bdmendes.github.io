@@ -1,6 +1,6 @@
 ---
 result: 1-0
-tournament: CN Jovens S20 2020
+tournament: CN Jovens S20 19/20
 black: Ricardo Rodrigues
 blackElo: 1449
 whiteElo: 1440

@@ -1,7 +1,7 @@
 ---
 white: João Lopes
 blackElo: 1715
-tournament: Taça AXP 2026
+tournament: Taça AXP 25/26
 round: 2
 board: 3
 result: 0-1

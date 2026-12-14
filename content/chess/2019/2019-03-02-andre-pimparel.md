@@ -2,7 +2,7 @@
 white: André Pimparel
 blackElo: 1420
 whiteElo: 1360
-tournament: CD Jovens AXDB S18 2019
+tournament: CD Jovens AXDB S18 18/19
 result: 1-0
 board: 3
 round: 2

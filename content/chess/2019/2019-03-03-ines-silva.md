@@ -4,7 +4,7 @@ whiteElo: 1843
 blackElo: 1420
 board: 1
 round: 3
-tournament: CD Jovens AXDB S18 2019
+tournament: CD Jovens AXDB S18 18/19
 result: 0-1
 ---
 

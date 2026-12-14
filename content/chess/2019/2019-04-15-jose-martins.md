@@ -2,7 +2,7 @@
 black: José Martins
 whiteElo: 1423
 blackElo: 1503
-tournament: CN Jovens S18 2019
+tournament: CN Jovens S18 18/19
 result: 0-1
 board: 6
 round: 4

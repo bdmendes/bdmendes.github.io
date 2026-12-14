@@ -1,6 +1,6 @@
 ---
 result: 1-0
-tournament: CN Jovens S20 2020
+tournament: CN Jovens S20 19/20
 black: Maria Cerqueira
 blackElo: 1231
 whiteElo: 1440

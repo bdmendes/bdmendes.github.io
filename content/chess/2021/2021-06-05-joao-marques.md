@@ -1,7 +1,7 @@
 ---
 whiteElo: 1471
 black: João Marques
-tournament: CD Jovens AXP S20 2021
+tournament: CD Jovens AXP S20 20/21
 result: 1-0
 blackElo: 1121
 round: 2

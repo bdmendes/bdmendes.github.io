@@ -2,7 +2,7 @@
 black: José Pinto
 whiteElo: 1379
 result: 1-0
-tournament: Taça Augusta Con 2018
+tournament: Taça Augusta Con 18/19
 board: 3
 round: 3
 ---

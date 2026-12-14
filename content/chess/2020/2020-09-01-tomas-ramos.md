@@ -1,6 +1,6 @@
 ---
 result: 0-1
-tournament: CN Jovens S20 2020
+tournament: CN Jovens S20 19/20
 white: Tomás Ramos
 whiteElo: 1551
 blackElo: 1440

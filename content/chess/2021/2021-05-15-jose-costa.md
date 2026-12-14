@@ -1,6 +1,6 @@
 ---
 black: José Costa
-tournament: CD Equipas AXP 2021
+tournament: CD Equipas AXP 20/21
 result: 1-0
 blackElo: 1490
 whiteElo: 1460

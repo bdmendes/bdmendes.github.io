@@ -1,6 +1,6 @@
 ---
 result: 0-1
-tournament: CN Jovens S20 2020
+tournament: CN Jovens S20 19/20
 black: Marcelo Carreira
 blackElo: 1783
 whiteElo: 1440

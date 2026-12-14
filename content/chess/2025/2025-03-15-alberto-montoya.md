@@ -3,7 +3,7 @@ black: Alberto Montoya
 blackElo: 1615
 whiteElo: 1737
 result: 1-0
-tournament: CN Equipas 3ªD 2025
+tournament: CN Equipas 3ªD 24/25
 board: 3
 round: 4
 ---

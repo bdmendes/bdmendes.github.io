@@ -5,7 +5,7 @@ whiteElo: 1817
 blackElo: 1720
 round: 7
 board: 2
-tournament: CN Equipas 3ªD 2026
+tournament: CN Equipas 3ªD 25/26
 result: 1/2-1/2
 ---
 

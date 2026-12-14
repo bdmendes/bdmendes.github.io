@@ -1,6 +1,6 @@
 ---
 white: Francisco Duarte
-tournament: CN Amador S1600 2018
+tournament: CN Amador S1600 18/19
 result: 1/2-1/2
 board: 7
 round: 5

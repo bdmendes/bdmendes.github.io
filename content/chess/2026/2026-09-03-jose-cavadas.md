@@ -1,6 +1,6 @@
 ---
 white: José Cavadas
-tournament: CN Amador S2000 2026
+tournament: CN Amador S2000 26/27
 result: 1/2-1/2
 board: 11
 round: 2
