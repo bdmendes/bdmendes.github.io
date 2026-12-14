@@ -28,8 +28,8 @@ import { Image } from "astro:assets";
 ---
 
 <div class="flex flex-col">
-  <div class="grow group">
-    <a class="block bleed rounded-field transition-[background-color,box-shadow] hover:gloss" href={url}>
+  <div class="grow">
+    <a class="block bleed rounded-field transition-shadow hover:gloss" href={url}>
       <div
         class={`w-full flex flex-col items-start gap-2.5 ${forceVertical ? "" : "sm:flex-row sm:gap-3.5"}`}
       >
@@ -52,7 +52,7 @@ import { Image } from "astro:assets";
             {status == "green" && (<div aria-label="status" class="status bg-green-600"></div>)}
             {status == "grey" && (<div aria-label="status" class="status bg-gray-400"></div>)}
             {status == "red" && (<div aria-label="status" class="status bg-red-400"></div>)}
-            <div class="transition-colors group-hover:text-primary">
+            <div>
               <h2 class="text-xl font-bold">
               {title}
               </h2>

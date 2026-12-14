@@ -126,7 +126,11 @@ html[data-theme="shadow"] .astro-code span {
 }
 
 @utility interactive {
-  @apply transition-[color,background-color,box-shadow] hover:text-primary hover:bg-transparent hover:gloss;
+  @apply transition-shadow hover:bg-transparent hover:gloss;
+}
+
+@utility link-outline {
+  @apply outline outline-base-content/20 outline-offset-2;
 }
 
 @utility gloss-selected {
@@ -212,7 +216,7 @@ body {
 
 .prose {
   .badge-outline {
-    @apply border-base-content/30 text-muted transition-colors hover:border-primary hover:text-primary;
+    @apply border-base-content/30 text-muted transition-colors hover:border-base-content/60;
   }
 }
 
@@ -233,7 +237,7 @@ body {
   }
 
   a {
-    @apply decoration-primary decoration-1 underline-offset-3 transition-colors hover:text-primary;
+    @apply rounded-field decoration-1 underline-offset-3;
   }
 
   blockquote {

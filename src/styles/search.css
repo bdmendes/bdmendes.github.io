@@ -65,10 +65,6 @@
 }
 
 @media (hover: hover) {
-  .pf-result-link:hover {
-    color: var(--color-primary) !important;
-  }
-
   .pf-result-card:hover {
     box-shadow: var(--edge) !important;
   }
@@ -83,7 +79,6 @@
 }
 
 .pf-input-clear {
-  transition: color 150ms !important;
   inset-inline-end: 0 !important;
   top: 0 !important;
   height: 100% !important;
@@ -93,11 +88,12 @@
 
 .pf-input-clear:hover {
   background: none !important;
+  color: var(--pf-text-muted) !important;
 }
 
 @media (hover: hover) {
   .pf-input-clear:hover {
-    color: var(--color-primary) !important;
+    color: var(--color-muted) !important;
   }
 }
 
