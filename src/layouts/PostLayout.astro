@@ -3,6 +3,7 @@ import BaseLayout from "./BaseLayout.astro";
 import PrevNext, { type NavLink } from "@components/PrevNext.astro";
 import dayjs from "dayjs";
 import localizedFormat from "dayjs/plugin/localizedFormat";
+import { escapePath } from "src/lib/util";
 
 export interface Props {
   title: string;
@@ -81,7 +82,7 @@ const displayDate = dayjs(date).format("ll");
         {
           tags?.map((tag) => (
             <a
-              href={`/${badge}/${tagEndpoint}/${tag}`}
+              href={`/${badge}/${tagEndpoint}/${escapePath(tag)}`}
               class="badge badge-outline no-underline"
             >
               {tag}

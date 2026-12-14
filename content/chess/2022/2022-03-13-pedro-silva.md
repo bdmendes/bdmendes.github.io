@@ -1,5 +1,5 @@
 ---
-tournament: Taça Portugal 2022
+tournament: Taça Portugal 21/22
 result: 1-0
 white: Pedro Silva
 blackElo: 1561

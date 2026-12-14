@@ -2,7 +2,7 @@
 blackElo: 1737
 whiteElo: 1842
 white: Ricardo Alvarez
-tournament: Taça Portugal 2025
+tournament: Taça Portugal 24/25
 board: 1
 round: 4
 result: 1-0

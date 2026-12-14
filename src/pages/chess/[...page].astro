@@ -6,6 +6,7 @@ import {
   buildChessMetaTags,
   createChessSlug,
   createChessTitleSplit,
+  escapePath,
   sortedByDate,
   getChessPoints,
   gameColor,
@@ -29,7 +30,7 @@ const tournaments = games.map((p) => p.data.tournament);
 let uniqueTournaments = [...new Set(tournaments)];
 const tournamentsPathsMap: [string, string, number][] = uniqueTournaments.map((y) => [
   y,
-  "/chess/tournament/" + y,
+  "/chess/tournament/" + escapePath(y),
   tournaments.filter((t) => t == y).length,
 ]);
 const [points, totalGames] = await getChessPoints();

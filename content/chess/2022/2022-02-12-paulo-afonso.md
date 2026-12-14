@@ -1,5 +1,5 @@
 ---
-tournament: Taça Portugal 2022
+tournament: Taça Portugal 21/22
 result: 0-1
 black: Paulo Afonso
 blackElo: 1569

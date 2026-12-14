@@ -2,7 +2,7 @@
 black: Tomás Jesus
 whiteElo: 1732
 blackElo: 1797
-tournament: Taça Portugal 2026
+tournament: Taça Portugal 25/26
 result: 0-1
 board: 4
 round: 2

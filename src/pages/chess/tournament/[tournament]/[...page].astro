@@ -7,6 +7,7 @@ import {
   capitalize,
   createChessSlug,
   createChessTitleSplit,
+  escapePath,
   sortedByDate,
   getChessPoints,
   gameColor,
@@ -18,8 +19,7 @@ import type { GetStaticPaths } from "astro";
 import ChessMiniature from "@components/ChessMiniature.astro";
 import ChessProgress from "@components/ChessProgress.astro";
 
-const { page } = Astro.props;
-const { tournament } = Astro.params;
+const { page, tournament } = Astro.props;
 
 export const getStaticPaths = (async ({ paginate }) => {
   const games = sortedByDate(await getCollection("chess"));
@@ -30,7 +30,8 @@ export const getStaticPaths = (async ({ paginate }) => {
     const matchingGames = games.filter((p) => p.data.tournament === tournament);
     return paginate(matchingGames, {
       pageSize: PAGINATION_SIZE,
-      params: { tournament },
+      params: { tournament: escapePath(tournament) },
+      props: { tournament },
     });
   });
 }) satisfies GetStaticPaths;
@@ -71,5 +72,5 @@ const [points, totalGames] = await getChessPoints(tournament);
       ))
     }
   </ul>
-  <PaginationButtons page={page} path={"/chess/tournament/" + tournament} />
+  <PaginationButtons page={page} path={"/chess/tournament/" + escapePath(tournament)} />
 </BaseLayout>

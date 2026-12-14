@@ -59,9 +59,7 @@ const chessGamesCollection = defineCollection({
           },
         )
         .optional(),
-      tournament: z.string().refine((val) => !val.includes("/"), {
-        message: "Tournament name cannot contain slashes",
-      }),
+      tournament: z.string(),
       result: z.enum(["1-0", "0-1", "1/2-1/2"]),
       whiteElo: z
         .number()

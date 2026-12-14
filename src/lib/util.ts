@@ -22,6 +22,12 @@ export function createSlug(title: string) {
     .replace(/^-+|-+$/g, "");
 }
 
+export function escapePath(segment: string) {
+  return segment.replace(/[/~%?#\\]/g, (char) =>
+    "~" + char.charCodeAt(0).toString(16).toUpperCase(),
+  );
+}
+
 export function sortedByDate<C extends { id: string; data: any }>(
   entry: C[],
   yearPriority: boolean = false,

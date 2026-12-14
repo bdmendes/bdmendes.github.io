@@ -2,7 +2,7 @@
 white: Nuno Ribeiro
 whiteElo: 1528
 blackElo: 1715
-tournament: Taça Portugal 2026
+tournament: Taça Portugal 25/26
 result: 0-1
 board: 4
 round: 4

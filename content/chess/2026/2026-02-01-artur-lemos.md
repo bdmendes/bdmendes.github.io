@@ -2,7 +2,7 @@
 white: Artur Lemos
 blackElo: 1708
 whiteElo: 1608
-tournament: Taça Portugal 2026
+tournament: Taça Portugal 25/26
 result: 0-1
 board: 3
 round: 3

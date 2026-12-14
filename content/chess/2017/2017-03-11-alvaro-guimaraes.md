@@ -1,5 +1,5 @@
 ---
-tournament: Taça Portugal 2017
+tournament: Taça Portugal 17/18
 result: 0-1
 black: Álvaro Guimarães
 blackElo: 1876
