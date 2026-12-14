@@ -15,11 +15,6 @@ export const ROUTES = {
 };
 
 export const SOCIALS = {
-  GitHub: {
-    icon: "mdi:github",
-    nav: true,
-    url: "https://github.com/bdmendes",
-  },
   LinkedIn: {
     icon: "mdi:linkedin",
     nav: false,
