@@ -1,6 +1,6 @@
 ---
 black: Herve Jullian
-tournament: CN Amador S2000 26/27
+tournament: CN Amador S2000 25/26
 result: 1-0
 board: 15
 round: 6

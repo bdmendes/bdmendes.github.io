@@ -1,6 +1,6 @@
 ---
 white: José Silva
-tournament: CN Amador S1600 18/19
+tournament: CN Amador S1600 17/18
 result: 0-1
 board: 6
 round: 1

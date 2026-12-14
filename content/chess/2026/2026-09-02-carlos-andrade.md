@@ -1,6 +1,6 @@
 ---
 black: Carlos Andrade
-tournament: CN Amador S2000 26/27
+tournament: CN Amador S2000 25/26
 result: 1/2-1/2
 board: 2
 round: 1

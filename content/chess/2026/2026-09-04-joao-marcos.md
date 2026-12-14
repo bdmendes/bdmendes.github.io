@@ -1,6 +1,6 @@
 ---
 black: João Marcos
-tournament: CN Amador S2000 26/27
+tournament: CN Amador S2000 25/26
 result: 0-1
 board: 13
 round: 4
