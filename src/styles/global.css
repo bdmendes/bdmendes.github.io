@@ -212,7 +212,7 @@ body {
 
 .prose {
   .badge-outline {
-    @apply border-base-content/30 text-muted transition-colors hover:border-base-content/60;
+    @apply border-base-content/30 text-muted;
   }
 }
 

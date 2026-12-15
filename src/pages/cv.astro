@@ -11,6 +11,7 @@ const entries = (await getCollection("cv")).toSorted(
     b.data.from.localeCompare(a.data.from),
 );
 const description = entries.filter((e) => e.data.type === "description")[0];
+const socials = Object.entries(SOCIALS).filter(([, { nav }]) => nav === false);
 const groupByLocation = (type: "experience" | "education") =>
   Map.groupBy(entries.filter((e) => e.data.type === type), (e) => e.data.location).values();
 ---
@@ -20,14 +21,19 @@ const groupByLocation = (type: "experience" | "education") =>
     <h1 class="text-4xl md:text-5xl font-bold tracking-tight">Bruno Mendes</h1>
     <div class="min-w-0">
       <p class="text-lg md:text-xl font-medium mb-1">{description.data.title}</p>
-      <a
-        class="flex w-fit items-center gap-1.5 font-sans text-xs text-muted"
-        href={SOCIALS.LinkedIn.url}
-        target="_blank"
-      >
-        <Icon size="16" name={SOCIALS.LinkedIn.icon} class="no-print" />
-        {SOCIALS.LinkedIn.url.replace("https://www.", "")}
-      </a>
+      <div class="flex w-fit items-center gap-3 font-sans text-xs text-muted">
+        {socials.map(([name, { icon, url, label }]) => (
+          <a
+            class="flex w-fit items-center gap-1 font-sans text-xs text-muted"
+            href={url}
+            aria-label={label ? `${name} (${label})` : undefined}
+            target="_blank"
+          >
+            <Icon size="16" name={icon} />
+            {label ?? url.replace(/^https:\/\/(www\.)?/, "")}
+          </a>
+        ))}
+      </div>
     </div>
     <p class="mt-3 basis-full leading-relaxed text-muted">{description.body}</p>
   </header>

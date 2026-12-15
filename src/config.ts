@@ -14,11 +14,18 @@ export const ROUTES = {
   cv: "CV",
 };
 
-export const SOCIALS = {
+export const SOCIALS: Record<string, { icon: string; nav: boolean; url: string; label?: string }> = {
+  GitHub: {
+    icon: "mdi:github",
+    nav: false,
+    url: "https://github.com/bdmendes",
+    label: "bdmendes",
+  },
   LinkedIn: {
     icon: "mdi:linkedin",
     nav: false,
     url: "https://www.linkedin.com/in/bdmendes",
+    label: "bdmendes",
   },
   Email: {
     icon: "mdi:email",
