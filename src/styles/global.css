@@ -129,10 +129,6 @@ html[data-theme="shadow"] .astro-code span {
   @apply transition-shadow hover:bg-transparent hover:gloss;
 }
 
-@utility link-outline {
-  @apply outline outline-base-content/20 outline-offset-2;
-}
-
 @utility gloss-selected {
   background: linear-gradient(
     135deg,
