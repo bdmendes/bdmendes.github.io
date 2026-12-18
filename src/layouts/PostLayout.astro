@@ -68,6 +68,7 @@ const displayDate = dayjs(date).format("ll");
       )
     }
     <div aria-hidden="true" class="flex flex-wrap items-center gap-x-3 gap-y-2 max-w-min min-w-full pt-1">
+      <span hidden data-pagefind-filter="category" data-pagefind-meta="category" class="pagefind-exclude">{badge}</span>
       {date && <time datetime={dayjs(date).format("YYYY-MM-DD")} data-pagefind-meta={`date:${displayDate}`} class="pagefind-exclude text-subtle leading-tight">{displayDate}</time>}
       <div class={"flex gap-2 flex-wrap"}>
         {
