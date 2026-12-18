@@ -67,8 +67,8 @@ const displayDate = dayjs(date).format("ll");
         <h1 data-pagefind-meta="title" class="pagefind-exclude mb-2 text-3xl md:text-4xl max-w-min min-w-full font-bold text-balance">{title}</h1>
       )
     }
-    <div aria-hidden="true" class=`flex flex-wrap items-center gap-x-3 gap-y-2 max-w-min min-w-full ${(tags?.length || disabledTags?.length) ? "pt-1": ""}`>
-      {date && <time datetime={dayjs(date).format("YYYY-MM-DD")} data-pagefind-meta={`date:${displayDate}`} class="pagefind-exclude text-subtle">{displayDate}</time>}
+    <div aria-hidden="true" class="flex flex-wrap items-center gap-x-3 gap-y-2 max-w-min min-w-full pt-1">
+      {date && <time datetime={dayjs(date).format("YYYY-MM-DD")} data-pagefind-meta={`date:${displayDate}`} class="pagefind-exclude text-subtle leading-tight">{displayDate}</time>}
       <div class={"flex gap-2 flex-wrap"}>
         {
           tags?.map((tag) => (
