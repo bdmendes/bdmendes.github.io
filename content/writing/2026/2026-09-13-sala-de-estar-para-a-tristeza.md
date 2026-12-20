@@ -19,7 +19,7 @@ e deve cingir-se aos textos, ser nomeada
 para depois ser deportada, contava  
 
 mas ela anda por aí, hoje na maratona  
-tinha o placard 12750 e suplicava  
+tinha o dorsal 12750 e suplicava  
 eu quero cair nos braços de alguém  
 
 e eu disse-lhe, anda chorar, anda chorar  
