@@ -1,0 +1,13 @@
+---
+title: Crescimento intelectual
+---
+
+O salto de fé a que acedi iria tardar um quanto, partindo de mim. Era tão belo, o mistério, tão charmosa, a presença, tão confortável a comparação entre o imaginário do passado, desfalecendo numa sala de ginásio ou caminhando deslocado nas ruas, e o presente coordenado e fechado ao mundo, que não sabia quando, como ou porque iria tão cedo refletir em desfazer tudo isto para avançar e abrir a porta a toda a massa exterior que inevitavelmente viria com aquele passo.
+
+O que eu pensava ou deixava de pensar não merece muita atenção, porém, porque a realidade foi rápida. Avançamos contra as normas temporais do passado ou o medo instalado no presente, à sombra de uma certeza que nem sempre foi certa, mas um salto de fé relativamente seguro porque havia um encaixe e o tempo escasso parecia ouro.
+
+E se associadas à disponibilidade vêm oportunidades de fortalecimento e consolidação, também vem o comodismo e a reversão da mudança que havia resultado da urgência em colocar o outro confortável e alheio aos traços mais nauseantes de personalidade. Derrubada a barreira psicológica do obscurantismo e regressada a normalidade acostada e desinteressante em que todos mais ou menos inevitavelmente caímos, restava saber se tudo continuaria a fazer sentido.
+
+Ardoso o físico, quentes as noites, atribulados e nublados os dias se passaram, problemas surgiram, desvalorizados para teu desespero, que atingiu uma intensidade que nem os meus dedos batendo neste teclado nos dias mais perdidos alguma vez tentaram. Quis defender-me, para tirar algum sentido das situações, escrever uma frase bonita na minha mente e seguir satisfeito por crescer ou pelo menos por nada ter caído. E muita coisa caiu, por minha culpa, por culpa tua, levantamo-nos, por um tempo, caímos de novo, em ciclo, são fases, não são, voltam a ser.
+
+Começo este ano tendo calcado todo este percurso e chegando até ao fim que a sociedade espera, mas muito ciente de que preciso de ser mais, de criar mais pontes, de defender-me menos e pedir mais vezes desculpa, de evitar pedir desculpa porque deixei por dizer alguma loucura que me veio ao pensamento, por muito que isto me custe, por muito que me custe destruir filosofias antigas que defendo, por muito que me custe mudar, por muito que me custe ser igual, por muito que me custe ser diferente, para te salvar a ti, para me salvar a mim, para manter viva a chama e me ver ao espelho com um brilho nos olhos e acompanhado por ti quiçá sorrindo.

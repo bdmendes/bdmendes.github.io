@@ -1,0 +1,11 @@
+---
+title: Abandono. Desprezo. Ingratidão
+---
+
+Há anos, comecei a ver o mundo pelos meus olhos, e reparei em fenómenos errados, desnecessários, antiquados. Tornei-me o crítico por que hoje todos me conhecem. Fi-lo numa altura disruptiva, em que todos se exaltam e saltam por fim do silo em que muito bem estavam metidos, mas do qual muito imperiosamente tinham de escapar, se ousavam ter uma vida independente, movida por causas ou pelo menos por prazeres moralmente equilibrados sem descurar um propósito suficientemente claro.
+
+Não foi de todo catastrófico, esse tempo. Se comparado com a aventura rumo ao abismo que muitos experimentam nesse período, o descaracterístico ano de transição que vivi passa despercebido. Construí algumas relações interessantes e construí-me para entrar rápido e sólido na etapa seguinte, que foi melhor, mais pessoal, mais realizada. Arrastando-se o ponteiro do tempo um pouco mais, até hoje, vi aparecer uma pequena comunidade, muito próxima e extraordinariamente funcional, como pouco com certeza haverá, e mais, rompi com as minhas perspetivas catastróficas de incapacidade e eterno marasmo conhecendo uma mulher linda que peca sobretudo por ter dificuldades em compreendê-lo.
+
+Tudo isto é sabido, ou pelo menos facilmente dedutível, mas ignora por completo a degradação forte dos laços fundamentais. Em vez de uma oscilação, necessária, aquando do início desta história, vi uma queda a pique que se revelou sobre a forma de incompreensão, que é mútua, cruel e inapagável. Não haverá nó a desatar neste imbróglio que dura eternidades e começou quando procurava pela primeira vez amizades novas, redarguia altivo, inofensivamente, talvez.
+
+É raro, numa comunidade, existir discernimento e estabilidade suficiente para evitar que um desvio tenha consequências espigadas. Eu percebo o que se passou, e sei as dificuldades que aquela altura colocou. Mas olho para esta situação, hoje, ainda, sem saber o que fazer, com uma tristeza que não obstante silenciosa não pode estar nunca em alguém que despreza.
